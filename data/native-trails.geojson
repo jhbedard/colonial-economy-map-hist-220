@@ -7,18 +7,71 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-77.40, 37.23], [-78.20, 36.45], [-78.70, 36.20], [-79.10, 36.08], [-79.27, 36.10],
-          [-79.45, 36.07], [-79.64, 35.95], [-79.80, 35.72], [-80.12, 35.63], [-80.47, 35.67],
-          [-80.58, 35.41], [-80.84, 35.23], [-80.74, 34.92]
+          [
+            -77.4,
+            37.23
+          ],
+          [
+            -78.2,
+            36.45
+          ],
+          [
+            -78.7,
+            36.2
+          ],
+          [
+            -79.1,
+            36.08
+          ],
+          [
+            -79.27,
+            36.1
+          ],
+          [
+            -79.45,
+            36.07
+          ],
+          [
+            -79.64,
+            35.95
+          ],
+          [
+            -79.8,
+            35.72
+          ],
+          [
+            -80.12,
+            35.63
+          ],
+          [
+            -80.47,
+            35.67
+          ],
+          [
+            -80.58,
+            35.41
+          ],
+          [
+            -80.84,
+            35.23
+          ],
+          [
+            -80.74,
+            34.92
+          ]
         ]
       },
       "properties": {
         "name": "The Trading Path (Occaneechi Path)",
         "date": "1600s onward",
         "route": "Approximate: from the Petersburg, Virginia area southwest through the North Carolina Piedmont (near present-day Hillsborough, Salisbury, and Charlotte) to the Catawba and Waxhaw towns.",
-        "then": "Native towns were already linked by trails. In the late 1600s, Virginia fur traders used this route to bring caravans of horses loaded with guns, gunpowder, knives, blankets, and hatchets to Native towns, trading for deerskins and furs. The trade made a well-defined route necessary, and it depended on Native towns, guides, and hunters.",
+        "then": "Native towns were already linked by trails. In the late 1600s, Virginia fur traders used this route to bring caravans of horses loaded with guns, gunpowder, knives, blankets, and hatchets to Native towns, trading for deerskins and furs. The trade made a well-defined route necessary, and it depended on Native towns, guides, and hunters. John Lawson met one of these Virginia traders, John Stewart, in Catawba country in 1701, with \"seven Horses along with him, loaded with English Goods for the Indians.\"",
         "legacy": "North Carolina's official historical marker calls it \"the interstate of its day.\" Its course roughly matches today's Interstate 85.",
-        "sources": ["NC Dept. of Natural and Cultural Resources, Highway Historical Marker G-35", "Gallay, The Indian Slave Trade (2002)"]
+        "sources": [
+          "NC Dept. of Natural and Cultural Resources, Highway Historical Marker G-35",
+          "Gallay, The Indian Slave Trade (2002)",
+          "Lawson, A New Voyage to Carolina (1709), 43"
+        ]
       }
     },
     {
@@ -26,8 +79,38 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-71.11, 42.37], [-71.42, 42.33], [-71.55, 42.35], [-71.80, 42.27], [-72.10, 42.21],
-          [-72.40, 42.15], [-72.59, 42.10], [-72.68, 41.76]
+          [
+            -71.11,
+            42.37
+          ],
+          [
+            -71.42,
+            42.33
+          ],
+          [
+            -71.55,
+            42.35
+          ],
+          [
+            -71.8,
+            42.27
+          ],
+          [
+            -72.1,
+            42.21
+          ],
+          [
+            -72.4,
+            42.15
+          ],
+          [
+            -72.59,
+            42.1
+          ],
+          [
+            -72.68,
+            41.76
+          ]
         ]
       },
       "properties": {
@@ -36,7 +119,9 @@
         "route": "Approximate: west from the Massachusetts Bay area to the Connecticut River, then south to Hartford. The exact route Hooker's party took is not known.",
         "then": "In June 1636, minister Thomas Hooker led about one hundred members of his congregation on a two-week overland journey from Massachusetts Bay to the Connecticut River. They followed a Native American trail, later known as the Connecticut Path or the Bay Path. English colonists moved inland along routes Native people had already made.",
         "legacy": "Hooker's party founded Hartford, now the capital of Connecticut, on the Connecticut River, a major artery of New England's early fur and farm trade.",
-        "sources": ["Finlay, \"Thomas Hooker,\" Connecticut Humanities (2021)"]
+        "sources": [
+          "Finlay, \"Thomas Hooker,\" Connecticut Humanities (2021)"
+        ]
       }
     },
     {
@@ -44,8 +129,38 @@
       "geometry": {
         "type": "LineString",
         "coordinates": [
-          [-73.69, 42.73], [-73.45, 42.80], [-73.20, 42.71], [-73.11, 42.70], [-72.95, 42.64],
-          [-72.87, 42.63], [-72.74, 42.60], [-72.60, 42.59]
+          [
+            -73.69,
+            42.73
+          ],
+          [
+            -73.45,
+            42.8
+          ],
+          [
+            -73.2,
+            42.71
+          ],
+          [
+            -73.11,
+            42.7
+          ],
+          [
+            -72.95,
+            42.64
+          ],
+          [
+            -72.87,
+            42.63
+          ],
+          [
+            -72.74,
+            42.6
+          ],
+          [
+            -72.6,
+            42.59
+          ]
         ]
       },
       "properties": {
@@ -54,7 +169,9 @@
         "route": "Approximate: from the Hudson and Mohawk River valleys in New York east over the Hoosac Mountains and along the Deerfield River to the Connecticut River valley in Massachusetts.",
         "then": "Native peoples of the Northeast used this path as a trade and travel route between the Hudson and Connecticut River valleys, linking the Haudenosaunee world to the west with the nations of New England.",
         "legacy": "Massachusetts improved the road and in 1914 named it \"The Mohawk Trail\" as a scenic tourist route. Today it follows Route 2 from Charlemont to North Adams.",
-        "sources": ["National Park Service, \"Mohawk Trail\" (2020)"]
+        "sources": [
+          "National Park Service, \"Mohawk Trail\" (2020)"
+        ]
       }
     }
   ]

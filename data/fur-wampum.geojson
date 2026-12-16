@@ -4,21 +4,35 @@
   "features": [
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-69.32, 43.76] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.32,
+          43.76
+        ]
+      },
       "properties": {
         "name": "Monhegan and the Maine coast: John Smith's fur trading",
         "category": "fur",
         "date": "1614",
         "location_note": "Approximate: Monhegan Island, Maine",
-        "then": "On a voyage paid for by London investors, John Smith's crew fished while Smith traded with Native people along the coast for beaver and other furs. Native hunters and traders supplied all of the furs. Smith wrote up the trip to show investors that the region could make money.",
+        "then": "On a voyage paid for by London investors, John Smith's crew fished while Smith traded with Native people along the coast. He wrote that \"we got for trifles neere eleuen thousand Beuer skinnes, one hundred Martins, as many Otters.\" Farther east his goods were not wanted, because Native traders \"were so neere the French who afforded them better.\" Smith also reported that 25,000 furs were brought from these northern parts to France that year. Native hunters and traders supplied all of them.",
         "legacy": "Smith named the region \"New England\" in his writings, and his reports of fish and furs helped attract the investors and settlers who followed.",
         "outside_english": false,
-        "sources": ["Smith, Generall Historie (1624)"]
+        "sources": [
+          "Smith, Generall Historie (1624), 204, 213"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-69.77, 44.31] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.77,
+          44.31
+        ]
+      },
       "properties": {
         "name": "Kennebec River: Plymouth trades corn for beaver",
         "category": "fur",
@@ -27,12 +41,20 @@
         "then": "Plymouth colonists took surplus corn, a Native crop they had learned to grow, up the Kennebec River and traded it to Abenaki (Wabanaki) people for beaver pelts, and later set up a trading post there. Bradford records that Plymouth also used wampum in this trade.",
         "legacy": "Bradford describes beaver as Plymouth's main way to pay its debts to its London investors: the colony's finances depended on Native hunters and traders.",
         "outside_english": false,
-        "sources": ["Bradford, Of Plymouth Plantation"]
+        "sources": [
+          "Bradford, Of Plymouth Plantation"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-70.6, 41.74] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.6,
+          41.74
+        ]
+      },
       "properties": {
         "name": "Aptucxet (Manomet): Plymouth learns wampum from the Dutch",
         "category": "wampum",
@@ -41,26 +63,46 @@
         "then": "Isaack de Rasière, an official from New Netherland, came to Plymouth's trading post at Manomet and sold the colonists wampum. Bradford writes that it took them about two years to sell it to Native traders inland, but after that they could not get enough of it. He also writes that wampum made the Narragansett and Pequot, who produced it, rich and powerful.",
         "legacy": "English colonists adopted a Native money system for their own trade, a sign of how much they had to work within Native economies.",
         "outside_english": false,
-        "sources": ["Bradford, Of Plymouth Plantation", "Richter, Facing East (2001)"]
+        "sources": [
+          "Bradford, Of Plymouth Plantation",
+          "Richter, Facing East (2001)"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-71.6, 41.45] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6,
+          41.45
+        ]
+      },
       "properties": {
         "name": "Narragansett Bay and Long Island Sound: where wampum was made",
         "category": "wampum",
         "date": "1600s",
         "location_note": "Approximate: coastal southern New England and eastern Long Island",
-        "then": "Coastal Native peoples, including the Narragansett and Pequot, made wampum: white beads from whelk shells and purple beads from quahog clam shells. With European metal drills, they could make far more of it. Dutch and English traders bought wampum on the coast and traded it inland for furs, so the fur trade ran on a Native-made currency.",
+        "then": "Coastal Native peoples, including the Narragansett and Pequot, made wampum. Roger Williams described two kinds: white beads made from the stem of the periwinkle shell, six of which were worth an English penny, and black beads from the quahog, three to a penny. People on the shore \"Store up shells in Summer against Winter whereof to make their money.\" The English, French, and Dutch carried this \"Indian Money\" as far as six hundred miles to trade for furs, corn, and venison. Its value followed the European fur market: a fathom of wampum that had been worth nine or ten shillings fell to five, a fall \"occasioned by the fall of Beaver in England.\"",
         "legacy": "Control of wampum production was a source of wealth and power, and competition over it fed the Pequot War (1636–37).",
         "outside_english": false,
-        "sources": ["Richter, Facing East (2001)", "Handbook of North American Indians, vol. 15", "Bradford, Of Plymouth Plantation"]
+        "sources": [
+          "Williams, A Key into the Language of America (1643), chaps. 24–25",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "Bradford, Of Plymouth Plantation"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-71.06, 42.36] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.06,
+          42.36
+        ]
+      },
       "properties": {
         "name": "Boston: wampum becomes legal money",
         "category": "wampum",
@@ -69,40 +111,67 @@
         "then": "Coins were scarce in the colony, so the Massachusetts Bay General Court ordered that wampum would be accepted as payment for small sums, at six beads to the penny.",
         "legacy": "A colony's official money depended on beads made by Native producers. Colonies short of coin kept turning to substitutes, like wampum here and tobacco in the Chesapeake.",
         "outside_english": false,
-        "sources": ["Shurtleff, ed., Records of the Massachusetts Bay, vol. 1"]
+        "sources": [
+          "Shurtleff, ed., Records of the Massachusetts Bay, vol. 1"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-73.75, 42.65] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.75,
+          42.65
+        ]
+      },
       "properties": {
         "name": "Fort Orange (Albany): the Haudenosaunee fur trade",
         "category": "fur",
         "date": "1624 onward",
         "location_note": "Albany, New York",
-        "then": "The Dutch built Fort Orange on the upper Hudson River to buy furs. The Mohawk fought the Mahican for access to the post (1624–1628) and won, becoming the main Native traders there. After the English took New Netherland in 1664, the post became Albany, and the Haudenosaunee traded with the English there.",
+        "then": "The Dutch built Fort Orange on the upper Hudson River in Mahican country to buy furs. The Mahican, \"the nearest to the settlement of Renselaerswick and to Fort Orange\" (Jogues, 1646), were the first middlemen. The Mohawk fought the Mahican for access to the post. In 1628 the Dutch minister Jonas Michaelius complained that \"the business of furs is dull on account of the new war\" and that \"the Mohicans have fled.\" The Mohawk won and became the main Native traders there. Native sellers also gained from Dutch competition: \"Trade is free to all; this gives the Indians all things cheap, each of the Hollanders outbidding his neighbor.\" After the English took New Netherland in 1664, the post became Albany, and the Haudenosaunee traded with the English there.",
         "legacy": "Fort Orange grew into Albany, now the capital of New York. Albany stayed the center of New York's trade and diplomacy with the Haudenosaunee for the rest of the colonial era.",
         "outside_english": false,
-        "sources": ["Richter, Facing East (2001)", "Handbook of North American Indians, vol. 15"]
+        "sources": [
+          "Jameson, ed., Narratives of New Netherland (1909): Michaelius (1628); Jogues (1646)",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-76.3, 38.95] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3,
+          38.95
+        ]
+      },
       "properties": {
         "name": "Kent Island: Virginia's trade with the Susquehannock",
         "category": "fur",
         "date": "1631",
         "location_note": "Approximate: Kent Island, Chesapeake Bay, Maryland",
-        "then": "Virginia trader William Claiborne set up a trading post on Kent Island to buy beaver from the Susquehannock, who controlled the fur trade at the head of the Chesapeake. When Maryland was founded in 1634, Claiborne and Maryland fought over the post and the trade.",
+        "then": "The Susquehannock already controlled trade at the head of the Chesapeake when John Smith met them in 1608: they got \"their hatchets and Commodities by trade\" from the French to the north, and neighboring peoples had \"hatchets, kniues, peeces of iron, and brasse\" from them. In 1631 Virginia trader William Claiborne set up a trading post on Kent Island to buy beaver from the Susquehannock. When Maryland was founded in 1634, Claiborne and Maryland fought over the post and the trade.",
         "legacy": "English colonies competed, sometimes violently, for access to Native trading partners, which shows how valuable that trade was.",
         "outside_english": false,
-        "sources": ["Handbook of North American Indians, vol. 15"]
+        "sources": [
+          "Smith, Generall Historie (1624), 60–61",
+          "Handbook of North American Indians, vol. 15"
+        ]
       }
     },
     {
       "type": "Feature",
-      "geometry": { "type": "Point", "coordinates": [-71.21, 46.81] },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.21,
+          46.81
+        ]
+      },
       "properties": {
         "name": "Quebec: Wendat fur fleets",
         "category": "fur",
@@ -111,7 +180,34 @@
         "then": "Wendat traders brought canoes loaded with furs down the rivers to the French each summer, exchanging them for metal tools, kettles, and cloth. The Jesuits describe the trade as the base of the French colony and of their own missions.",
         "legacy": "A comparison case: like the English, the French colony's economy depended on Native traders who chose what to buy and where to sell.",
         "outside_english": true,
-        "sources": ["Thwaites, ed., Jesuit Relations", "Richter, Facing East (2001)"]
+        "sources": [
+          "Thwaites, ed., Jesuit Relations",
+          "Richter, Facing East (2001)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.95,
+          34.93
+        ]
+      },
+      "properties": {
+        "name": "Catawba towns: the Carolina deerskin trade",
+        "category": "fur",
+        "date": "1701",
+        "location_note": "Approximate: Catawba River valley, North and South Carolina border",
+        "then": "When the English explorer John Lawson walked through Catawba country in 1701, he met John Stewart, a trader from Virginia who \"had traded there for many Years\" and had brought \"seven Horses along with him, loaded with English Goods for the Indians,\" most of which he had already sold. South Carolina's governor had \"sent Knots to all the Indians thereabouts, for every Town to send in 10 Skins.\" Lawson also met a war captain traveling to trade with \"a Man-Slave with him, who was loaded with European Goods,\" a sign that the Carolina trade in captive people reached this region too.",
+        "legacy": "Traders from two English colonies competed for the deerskins of the same Native towns. The Catawba Nation remains in this valley today.",
+        "outside_english": false,
+        "sources": [
+          "Lawson, A New Voyage to Carolina (1709), 42–44",
+          "Gallay, The Indian Slave Trade (2002)",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
       }
     }
   ]

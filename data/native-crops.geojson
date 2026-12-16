@@ -15,12 +15,12 @@
         "name": "Jamestown: corn first, then tobacco",
         "date": "1607–1614",
         "crops": "Corn; tobacco",
-        "then": "Jamestown's first colonists did not grow enough food and relied on corn traded or taken from the Powhatan. When that supply broke down in the winter of 1609–1610 (the \"Starving Time\"), most of the colonists died. Around 1612, John Rolfe began growing a sweeter tobacco from seed brought from the Caribbean, a crop first developed by Native peoples there, and the first shipment went to England in 1614.",
+        "then": "Jamestown's first colonists did not grow enough food and relied on corn traded or taken from the Powhatan. Smith described how Powhatan women planted \"foure graines of wheate [corn] and two of beanes\" in each hill, and concluded that \"their victualls are their chiefest riches.\" When the corn supply broke down in the winter of 1609–1610 (the \"Starving Time\"), most of the colonists died. Around 1612, John Rolfe began growing a sweeter tobacco from seed brought from the Caribbean, a crop first developed by Native peoples there, and the first shipment went to England in 1614.",
         "legacy": "Tobacco became Virginia's main export and shaped the Chesapeake's plantation economy and its demand for labor, first indentured servants and then enslaved Africans. Virginia still produces tobacco today.",
         "location_note": "Jamestown Island, Virginia",
         "outside_english": false,
         "sources": [
-          "Smith, Generall Historie (1624)",
+          "Smith, Generall Historie (1624), 28, 34",
           "Walsh, Motives of Honor, Pleasure, and Profit (2010)",
           "Richter, Facing East (2001)",
           "Virginia Tobacco Board, Annual Report FY 2024–2025"
@@ -64,12 +64,13 @@
         "name": "Plymouth: Patuxet fields and Tisquantum",
         "date": "1620–1621",
         "crops": "Corn; beans; squash",
-        "then": "Plymouth was built on the cleared fields of Patuxet, a Wampanoag town emptied by an epidemic in 1616–1619. In the spring of 1621, Tisquantum (Squanto), a Patuxet man, showed the colonists how to plant corn. Plymouth's governor, William Bradford, wrote that he taught them to plant fish with the corn as fertilizer. Historians debate whether that method was a Native practice or one he learned in Europe.",
+        "then": "Plymouth was built on the cleared fields of Patuxet, a Wampanoag town emptied by an epidemic in 1616–1619. In the spring of 1621, Tisquantum (Squanto), a Patuxet man, showed the colonists how to plant corn. Plymouth's governor, William Bradford, wrote that he taught them to plant fish with the corn as fertilizer. Historians debate whether that method was a Native practice or one he learned in Europe. Even before that, the colonists had lived on Wampanoag corn: in November 1620 they found stored corn and beans and wrote that \"had we not thus haply found it, we had had no Corne for seede.\" By the 1620s Smith reported that the English at Plymouth caught the herring-like fish that swam up the brooks each April and would \"manure their land with them.\"",
         "legacy": "Plymouth survived its first years because of Native fields, seed, and knowledge. Corn, beans, and squash remain staples of North American farming and food.",
         "location_note": "Plymouth, Massachusetts",
         "outside_english": false,
         "sources": [
           "Bradford, Of Plymouth Plantation",
+          "Smith, Generall Historie (1624), 231, 246",
           "Richter, Facing East (2001)",
           "Handbook of North American Indians, vol. 15"
         ]
@@ -120,6 +121,95 @@
           "Thwaites, ed., Jesuit Relations",
           "Richter, Facing East (2001)",
           "Crown-Indigenous Relations Canada, news release (May 16, 2024)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.66,
+          37.41
+        ]
+      },
+      "properties": {
+        "name": "Werowocomoco: Powhatan sets the price of corn",
+        "date": "1608–1609",
+        "crops": "Corn",
+        "location_note": "Approximate: Powhatan's town on the York River, Virginia",
+        "then": "Jamestown needed Powhatan corn, and Powhatan knew it. When Captain Newport tried to trade small goods one at a time, Powhatan told him \"it is not agreeable to my greatnesse, in this pedling manner to trade for trifles.\" He valued \"a Basket of Corne more precious then a Basket of Copper; saying he could rate his Corne, but not the Copper.\" The English also undercut their own currency: after sailors were allowed to trade freely, Smith complained that goods \"could not be had for a pound of Copper, which before was sould vs for an ounce.\" Smith got the better of one deal, trading \"a pound or two of blew beades\" for two or three hundred bushels of corn by pretending the beads were rare. But a Powhatan speaker summed up who held the power: \"we know you cannot liue if you want our harvest.\"",
+        "legacy": "In Virginia's first years, Native farmers, not English colonists, controlled the food supply, and they bargained hard over its price.",
+        "outside_english": false,
+        "sources": [
+          "Smith, Generall Historie (1624), 51, 52, 75, 84"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.95,
+          42.31
+        ]
+      },
+      "properties": {
+        "name": "Massachusetts Bay: the Massachusett's planted islands",
+        "date": "1614",
+        "crops": "Corn; gardens",
+        "location_note": "Approximate: the islands of Massachusetts Bay",
+        "then": "When John Smith sailed the coast in 1614, he called the country of the Massachusett \"the Paradice of all those parts, for here are many Iles planted with Corne, Groues, Mulberies, saluage Gardens and good Harbours.\" He also described large cornfields along the shore. These were farmed landscapes, not wilderness.",
+        "legacy": "English colonists later settled on this same bay. Boston, founded in 1630, grew up among harbors and islands the Massachusett had long farmed.",
+        "outside_english": false,
+        "sources": [
+          "Smith, Generall Historie (1624), 214",
+          "Shurtleff, ed., Records of the Massachusetts Bay, vol. 1"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.45,
+          41.62
+        ]
+      },
+      "properties": {
+        "name": "Narragansett country: fields, crafts, and trade",
+        "date": "1630s–1643",
+        "crops": "Corn; beans",
+        "location_note": "Approximate: west side of Narragansett Bay, Rhode Island",
+        "then": "Roger Williams, who lived among the Narragansett, wrote that when a new field was cleared, neighbors \"forty, fifty, a hundred, &c. joyne, and come in to helpe freely.\" Work was also divided by craft: \"some who follow onely making of Bowes, some Arrowes, some Dishes (and the women make all their Earthen Vessells).\" The Narragansett traded \"their Corne, skins, Coates, Venison, Fish\" with the English, sometimes coming \"ten or twenty in a Company to trade amongst the English.\"",
+        "legacy": "Williams's Key (1643) preserved Narragansett words for farming, buying, and selling, one of the best records of how a Native economy worked in the 1600s.",
+        "outside_english": false,
+        "sources": [
+          "Williams, A Key into the Language of America (1643), chaps. 16, 25"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.05,
+          38.69
+        ]
+      },
+      "properties": {
+        "name": "Moyaone and the Potomac: corn, raids, and bargains",
+        "date": "1608–1623",
+        "crops": "Corn",
+        "location_note": "Approximate: Piscataway (Moyaone) and Nacotchtank towns on the upper Potomac, Maryland",
+        "then": "In 1622, after the Powhatan attack, hungry English colonists came up the Potomac for corn. The Patawomeck leader said he had none, \"but the Nacotchtanks and their confederats had,\" and called them his enemies. The English and Patawomeck bowmen raided the Nacotchtank town, \"taking what they liked, and spoiling the rest.\" Other English traders bargained instead: Captain Madison went to Moyaone, \"where hee got prouision for a moneth, and was promised much more.\"",
+        "legacy": "The English used rivalries between neighboring Native nations to get food, sometimes by trade and sometimes by force.",
+        "outside_english": false,
+        "sources": [
+          "Smith, Generall Historie (1624), 154, 156"
         ]
       }
     }
