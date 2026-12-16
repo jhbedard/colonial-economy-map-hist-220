@@ -157,13 +157,11 @@ function regionPopup(p) {
       <p class="aka">${orNoData(p.years)}</p>
       <p class="label">Main products</p>
       <p>${orNoData(p.products)}</p>
-      <p class="label">How colonists dealt with Native peoples</p>
+      <p class="label">Relations with Native nations</p>
       <p>${orNoData(p.native_role)}</p>
       <p class="label">How the Navigation Act of 1660 shaped the economy</p>
       <p>${orNoData(p.enumerated)}</p>
       ${p.then ? `<p class="label">What happened in the 1600s</p><p>${p.then}</p>` : ''}
-      <p class="label">Legacy</p>
-      <p>${orNoData(p.legacy)}</p>
       ${p.outside_english ? '<p class="flag">Outside the English colonies (New France). Shown for comparison.</p>' : ''}
       <p class="sources"><strong>Sources:</strong> ${sources}</p>
     </div>`;
@@ -443,7 +441,7 @@ const LAYERS = [
           'The Chesapeake\'s tobacco was on the list. The goods that came through Native trade, such as furs, ' +
           'deerskins, and wampum, were not, and neither were New England\'s fish and timber. The Act also required ' +
           'colonial trade to travel in English or colonial ships with mostly English crews. Each region\'s card ' +
-          'shows how its colonists dealt with Native peoples and how the Act shaped its economy.'
+          'shows its relations with Native nations and how the Act shaped its economy.'
   }
   // All five planned layers are now in this list.
 ];
