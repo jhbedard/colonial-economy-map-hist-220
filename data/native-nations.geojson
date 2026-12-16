@@ -13,17 +13,15 @@
       },
       "properties": {
         "name": "Powhatan",
-        "also_known": "Homeland called Tsenacommacah",
-        "homeland": "Tidewater Virginia, along the James, York, and Rappahannock rivers.",
-        "economy": "A paramount chiefdom of about 30 communities that farmed corn, beans, and squash and collected tribute in corn, skins, and copper. In Jamestown's first years, colonists depended on trading with the Powhatan for corn.",
-        "legacy": "The Pamunkey and Mattaponi, representing the original treaty signers, still pay an annual tribute to Virginia's government, a tradition from the treaties of 1646 and 1677. The Pamunkey Indian Tribe is federally recognized. Tobacco, a Native American crop, became Virginia's main export.",
+        "also_known": "Includes the Pamunkey, Mattaponi, Chickahominy, Rappahannock, Nansemond, and the other nations of the Powhatan paramount chiefdom",
+        "homeland": "Tidewater Virginia, from the James River north to the Potomac, including the Chesapeake Bay shore and part of the Eastern Shore.",
+        "economy": "The Powhatan economy was built on corn and on tribute. Smith counted about 5,000 people within sixty miles of Jamestown. Each household \"knoweth their owne lands, and gardens,\" but all held their land from the paramount chief, Powhatan (Wahunsonacock), \"vnto whom they pay tribute of skinnes, beads, copper, pearle, deere, turkies, wild beasts, and corne.\" Near Orapakes he kept a treasure house fifty or sixty yards long, filled with \"skinnes, copper, pearle, and beads.\" Women did the farming: they planted \"foure graines of wheate [corn] and two of beanes\" in each hill and also made \"mats, baskets, pots, morters.\" Men hunted, sometimes in drives of two or three hundred, and fished with weirs and dugout canoes that could carry forty people. Smith concluded that \"their victualls are their chiefest riches.\" When the English arrived, Powhatan set the terms of trade. He told Captain Newport, \"it is not agreeable to my greatnesse, in this pedling manner to trade for trifles,\" and he valued \"a Basket of Corne more precious then a Basket of Copper; saying he could rate his Corne, but not the Copper.\" The English flooded the market with copper until goods that once cost \"an ounce\" of copper cost \"a pound.\" Smith once got two or three hundred bushels of corn for \"a pound or two of blew beades\" by pretending they were rare. Food was Powhatan's strongest weapon. He asked Smith, \"What can you get by warre, when we can hide our provisions and fly to the woods?\" Another speaker told him, \"we know you cannot liue if you want our harvest.\" After 1614 the English turned to growing tobacco. Powhatan men were hired to hunt with English guns, and English settlers spread onto Powhatan land. After the attack of 1622, Smith argued that the English could now \"take their owne plaine fields and Habitations, which are the pleasantest places in the Countrey.\"",
+        "legacy": "<strong>English words:</strong> many everyday English words come from Powhatan words that Smith recorded: raccoon (aroughcun), opossum (opassom), moccasin (mockasins), tomahawk (tomahacks), persimmon (putchamins), hominy (vstatahamen), and corn pone (ponap).<br><strong>Pottery:</strong> the Pamunkey have kept their pottery tradition alive for centuries, and the Pamunkey Indian Museum and pottery program still teach and sell it.<br><strong>Tribute:</strong> every November the Pamunkey and Mattaponi still present game to the governor of Virginia, under a 1677 treaty. It's a living echo of the old tribute system.<br><strong>Fisheries:</strong> the Mattaponi run a shad hatchery on their reservation to restore the river's fish runs.<br><strong>Werowocomoco:</strong> archaeologists identified the site of Powhatan's capital on the York River in the early 2000s, and it is now protected by the National Park Service.<br><strong>Place names:</strong> Chesapeake, Potomac, Rappahannock, Pamunkey, Mattaponi, Chickahominy, Appomattox, and Nansemond all come from Powhatan names.",
         "outside_english": false,
         "radius_km": 85,
         "sources": [
           "Smith, Generall Historie (1624)",
-          "Richter, Facing East (2001)",
           "Handbook of North American Indians, vol. 15",
-          "Library of Virginia, \"We're Still Here\"",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
       }
@@ -39,39 +37,15 @@
       },
       "properties": {
         "name": "Piscataway",
-        "also_known": "Conoy",
-        "homeland": "North shore of the Potomac River, southern Maryland.",
-        "economy": "Led a chiefdom along the Potomac. Maryland's first English town, St. Mary's City (1634), was built on land of the Yaocomaco, a neighboring people, and early Maryland colonists traded with Native communities for corn and furs.",
-        "legacy": "In 2012, Maryland formally recognized two Piscataway groups, the Piscataway Conoy Tribe and the Piscataway Indian Nation, by executive order.",
+        "also_known": "Includes the Piscataway (Moyaone), Nacotchtank (Anacostan), and allied Potomac River towns, later known as the Conoy",
+        "homeland": "The north (Maryland) side of the Potomac River, from around Washington, D.C., south through Prince George's and Charles counties, Maryland.",
+        "economy": "The Piscataway and their allies controlled the upper Potomac, the farthest point ships could reach before the falls, so they sat at a crossroads of river trade. When John Smith explored the Potomac in 1608, he counted the towns on the north shore by their fighting men, ending with \"Moyowance with 100. And lastly, Nacotchtanke with 80.\" He noted that the hills along the river were \"many of them… planted\" and yielded \"no lesse plentie and varietie of fruit, then the river exceedeth with abundance of fish.\" While other towns on the river met him with ambushes, \"at Moyaones, Nacotchtant and Toags the people did their best to content vs.\" Upriver his men met \"diuers Saluages in Canowes, well loaden with the flesh of Beares, Deere and other beasts,\" and shared in it. Corn made the Piscataway valuable, and a target. In 1622, after the Powhatan attack on the English, the English came to the Potomac desperate for food. The Patawomeck sachem said he had no corn, \"but the Nacotchtanks and their confederats had,\" calling them his enemies. The English and forty or fifty Patawomeck bowmen raided the Nacotchtank town, slew eighteen (some reports said only four), and drove the rest into the woods, \"taking what they liked, and spoiling the rest.\" Other English traders bargained instead. Captain Madison went to Moyaone, \"where hee got prouision for a moneth, and was promised much more.\" The Patawomeck sachem also named the \"Pazaticans, the Nacotchtanks, and Moyaons\" as his \"mortall enemies.\" Smith's book shows how the English made use of these rivalries between neighboring peoples to get food and trade.",
+        "legacy": "<strong>Recognition:</strong> the Piscataway Indian Nation and the Piscataway Conoy Tribe were recognized by the State of Maryland in 2012, nearly 400 years after Smith's visit.<br><strong>Moyaone:</strong> the site of their main town, at Accokeek Creek in Maryland, is now part of Piscataway Park across the river from Mount Vernon, and its archaeology has revealed palisaded villages, pottery, and tools.<br><strong>Anacostia:</strong> the Anacostia River and Washington, D.C.'s Anacostia neighborhood are named after the Nacotchtank.<br><strong>The National Mall:</strong> the Smithsonian's National Museum of the American Indian stands on former Nacotchtank and Piscataway land, and Piscataway leaders have taken part in ceremonies there.<br><strong>Place names:</strong> Piscataway Creek, Accokeek, and Mattawoman Creek in Maryland come from their language.",
         "outside_english": false,
         "radius_km": 40,
         "sources": [
           "Handbook of North American Indians, vol. 15",
           "Maryland Executive Orders 01.01.2012.01 and .02"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.75,
-          38.55
-        ]
-      },
-      "properties": {
-        "name": "Nanticoke",
-        "also_known": "",
-        "homeland": "Eastern Shore of the Chesapeake Bay (Delmarva Peninsula).",
-        "economy": "Farmed, fished, and traded with Maryland and Virginia colonists. Over the century, English tobacco planters steadily took over their land.",
-        "legacy": "The Nanticoke Indian Tribe is recognized by the State of Delaware (2016 law), and New Jersey recognizes the Nanticoke Lenni-Lenape Tribal Nation as an American Indian tribe.",
-        "outside_english": false,
-        "radius_km": 45,
-        "sources": [
-          "Handbook of North American Indians, vol. 15",
-          "Delaware Laws, 148th Gen. Assembly, ch. 346 (2016)",
-          "New Jersey Attorney General, news release (Nov. 15, 2018)"
         ]
       }
     },
@@ -86,40 +60,17 @@
       },
       "properties": {
         "name": "Susquehannock",
-        "also_known": "",
-        "homeland": "Lower Susquehanna River, Pennsylvania and Maryland.",
-        "economy": "Powerful traders who supplied furs to Virginia, Maryland, and New Sweden traders. John Smith met them in 1608 and described them in his history.",
-        "legacy": "War and disease broke up the nation after the 1670s.",
+        "also_known": "Includes the Susquehannock towns of the lower Susquehanna River, later known as the Conestoga",
+        "homeland": "The lower Susquehanna River valley in south-central Pennsylvania, extending into northern Maryland at the head of the Chesapeake Bay.",
+        "economy": "The Susquehannock controlled the trade route between the Chesapeake Bay and the north, and in 1608 John Smith found them already rich in European goods. Smith's crew saw many \"hatchets, kniues, peeces of iron, and brasse\" among the Tockwogh people, who \"reported to haue from the Sasquesahanocks, a mightie people.\" The Susquehannock in turn got \"their hatchets and Commodities by trade\" from the French to the north, so they were middlemen between Canada and the Chesapeake. They lived \"two dayes iourney higher\" up the river than Smith's barge could go, in towns \"pallisadoed… to defend them from the Massawomekes their mortall enemies,\" and Smith estimated they could field \"neare 600 able men.\" Sixty of them came down to meet him \"with presents of Venison, Tobacco pipes three foot in length, Baskets, Targets, Bowes and Arrowes.\" Smith called them \"like Giants to the English,\" dressed in bear and wolf skins. Their arrowheads were made of \"the splinters of a white christall-like stone.\" They used wealth to make alliances: to win English help against the Massawomeck, five of their chiefs gave Smith a painted bearskin, a chain of white beads \"weighing at least six or seauen pound,\" and eighteen mantles of sewn skins, \"promising their aydes, victualls, or what they had.\" By the 1630s Europeans came looking for them. A Mohawk chief told a Dutch traveler in 1634 that he had met an Englishman who had travelled inland \"to learn the language of the Minquase and to buy the skins,\" and the Dutch noted that on streams running toward Minquas country \"a good many otter and beaver are caught.\" The Susquehannock also stayed a military power into the 1650s: Thwaites notes that they attacked the Iroquois so hard that the Iroquois sought peace with the French.",
+        "legacy": "<strong>The Susquehanna River:</strong> the river, and many places in Pennsylvania and Maryland, carry their name.<br><strong>The Conestoga wagon:</strong> the large freight wagon that carried settlers and goods west was named for the Conestoga Valley in Lancaster County, which took its name from the last Susquehannock town, Conestoga.<br><strong>Archaeological sites:</strong> their village sites along the lower Susquehanna have produced some of the best evidence of early Native–European trade in North America: brass kettles, glass beads, iron axes, and shell beads. They are displayed at the State Museum of Pennsylvania.<br><strong>Pottery and pipes:</strong> their distinctive collared clay pots and long smoking pipes, like the three-foot pipes Smith saw, are known from these sites.<br><strong>Descendants:</strong> after wars and disease, many surviving Susquehannock joined the Haudenosaunee, especially the Seneca and Cayuga, and their descendants live among those nations today.",
         "outside_english": false,
         "radius_km": 55,
         "sources": [
           "Smith, Generall Historie (1624)",
-          "Richter, Facing East (2001)",
+          "Jameson, ed., Narratives of New Netherland, 1609–1664 (1909)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896)",
           "Handbook of North American Indians, vol. 15"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.9,
-          40.4
-        ]
-      },
-      "properties": {
-        "name": "Lenape",
-        "also_known": "Delaware",
-        "homeland": "Delaware River valley: New Jersey, eastern Pennsylvania, southern New York, and northern Delaware.",
-        "economy": "Farmed, fished, and traded furs with Dutch, Swedish, and then English colonists. William Penn began negotiating land purchases with them in 1682.",
-        "legacy": "Many Lenape were later forced west. Today the Delaware Tribe of Indians, the Delaware Nation (Oklahoma), and the Stockbridge Munsee Community (Wisconsin) are federally recognized.",
-        "outside_english": false,
-        "radius_km": 85,
-        "sources": [
-          "Richter, Facing East (2001)",
-          "Handbook of North American Indians, vol. 15",
-          "BIA, Federal Register list of recognized tribes (2026)"
         ]
       }
     },
@@ -134,14 +85,14 @@
       },
       "properties": {
         "name": "Mahican",
-        "also_known": "Mohican",
-        "homeland": "Upper Hudson River valley, New York.",
-        "economy": "Traded furs with the Dutch at Fort Orange (later Albany). Lost control of that trade to the Mohawk in fighting during the 1620s.",
-        "legacy": "Today the Stockbridge Munsee Community in Wisconsin is federally recognized. Fort Orange, a fur-trade post, grew into Albany, New York's capital, after the English took over in 1664.",
+        "also_known": "Includes the Mahican (Muh-he-con-neok) communities of the upper Hudson and Housatonic valleys, later the Stockbridge Mohicans",
+        "homeland": "The upper Hudson River valley around present-day Albany, New York, extending east into western Massachusetts, Vermont, and Connecticut.",
+        "economy": "The Mahican lived at the center of the Dutch fur trade. The Dutch built Fort Orange (Albany) in their country in 1624, and Father Isaac Jogues wrote in 1646 that the Mahican, whom the French called \"the Wolves,\" were \"the nearest to the settlement of Renselaerswick and to Fort Orange.\" Being nearest to the traders meant being the middlemen, and the Mahican fought to keep that position. In the 1620s they went to war with the Mohawk to the west. A Dutch traveler in 1634 passed a hill where a Mohawk \"castle stood nine years before. They had been driven out by the Mahicans.\" The war hurt everyone's business. In 1628 the minister Jonas Michaelius complained that \"the business of furs is dull on account of the new war of the [Mohawks] against the Mohicans,\" and that \"the Mohicans have fled and their lands are unoccupied and are very fertile and pleasant.\" The Dutch at first joined the Mahican side, but after four Dutchmen were captured and burned they made peace with the Mohawk. Mahican land then drew Dutch farmers: near Rensselaerswyck, Jogues saw settlers sowing wheat and oats in \"pieces of ground… which the savages had formerly cleared.\" Competition among Dutch traders did help Native sellers: \"Trade is free to all; this gives the Indians all things cheap, each of the Hollanders outbidding his neighbor.\" The Mahican stayed a military power on the river. In 1643, Mahicans \"dwelling below Fort Orange\" attacked the Wiechquaesgeck people near Manhattan, killing seventeen and taking many women and children prisoner.",
+        "legacy": "<strong>The Stockbridge-Munsee Community:</strong> after being pushed from the Hudson and Massachusetts, the Mahican, joined by Munsee people, moved west several times and settled in Wisconsin. They are a federally recognized nation today.<br><strong>Wampum:</strong> the Mahican used wampum belts in diplomacy and trade along the Hudson. Belts and strings remain important cultural objects for the Stockbridge-Munsee.<br><strong>Baskets:</strong> splint basket-making continued in Mahican and Stockbridge communities, and examples are kept in museums and the tribe's own historical collections.<br><strong>The name in American culture:</strong> James Fenimore Cooper's novel <em>The Last of the Mohicans</em> (1826) made the name famous, though it mixes up the Mahican and the Mohegan of Connecticut, and the Mahican did not die out.<br><strong>Place names:</strong> Housatonic, Taconic, and Hoosick are generally traced to Mahican words.",
         "outside_english": false,
         "radius_km": 55,
         "sources": [
-          "Richter, Facing East (2001)",
+          "Jameson, ed., Narratives of New Netherland, 1609–1664 (1909)",
           "Handbook of North American Indians, vol. 15",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
@@ -158,43 +109,16 @@
       },
       "properties": {
         "name": "Haudenosaunee",
-        "also_known": "Iroquois Confederacy; Five Nations: Mohawk, Oneida, Onondaga, Cayuga, Seneca",
-        "homeland": "Central and western New York, from the Mohawk Valley to the Genesee River.",
-        "economy": "A confederacy of five nations that farmed large corn fields and fought for control of the beaver trade. After England took New Netherland in 1664, they traded with the English at Albany and formed the Covenant Chain alliance with New York (1677).",
-        "legacy": "The Tuscarora joined the confederacy around 1722, making it the Six Nations. Today Seneca, Cayuga, Oneida, Onondaga, Mohawk (Saint Regis), and Tuscarora nations are federally recognized. In 1988 Congress passed a resolution acknowledging \"the contribution made by the Iroquois Confederacy and other Indian Nations to the formation and development of the United States.\"",
+        "also_known": "Includes the Mohawk, Oneida, Onondaga, Cayuga, Seneca, and later the Tuscarora",
+        "homeland": "Central and western New York, from the Mohawk Valley to the Genesee River, south of Lake Ontario, extending into Pennsylvania, Ontario, and Quebec.",
+        "economy": "The Haudenosaunee were farmers who lived in permanent, fortified villages. The French writer Lescarbot explained in 1610 that they stayed in one place \"because they till the soil, whence they gather maize wheat… beans, edible roots,\" and that \"from necessity they draw their sustenance from the earth, as they are far from the sea.\" He described a \"great lake in their country\" with \"large and beautiful islands inhabited by the Iroquois, who are a great people.\" Historian Reuben Gold Thwaites later wrote that the five nations lived in \"palisaded villages south and east of lakes Erie and Ontario\" and called their league \"The Long House.\" Their population was probably no more than 17,000, yet they \"firmly held the waterways connecting the Hudson and Ohio rivers and the Great Lakes,\" the main trade routes of the interior. That control made them powerful in war. Lescarbot claimed they could raise \"as many as eight thousand men,\" and that they \"always have sentinels upon the routes of their enemies.\" After Champlain sided with their Algonquin and Huron rivals in 1609, they fought New France for most of the century. Their war parties destroyed the Huron missions in 1648–49 and kept attacking French settlements along the St. Lawrence. In the 1660s they made peace and let Jesuit missions into their villages, but they also faced pressure from \"Dutch and English settlers who were now crowding upon their lands.\" By 1710 the Jesuits reported seven mission stations spread over 150 leagues of Haudenosaunee country.",
+        "legacy": "<strong>Three Sisters farming:</strong> growing corn, beans, and squash together is central to Haudenosaunee tradition and is still taught and practiced today. Haudenosaunee communities also save and grow traditional white corn.<br><strong>Lacrosse:</strong> the game comes from the Haudenosaunee, who call it the Creator's Game. Traditional wooden sticks are still made, and the Haudenosaunee Nationals compete internationally as their own nation.<br><strong>Mohawk ironworkers:</strong> since the late 1800s, ironworkers from Kahnawake and Akwesasne have helped build skyscrapers and bridges, including the Empire State Building and the George Washington Bridge.<br><strong>Wampum belts:</strong> wampum belts recorded treaties and agreements. The Hiawatha Belt, which records the founding of the Confederacy, appears on the Haudenosaunee flag today.<br><strong>The longhouse:</strong> the bark-covered longhouse gave the Confederacy its name, Haudenosaunee, \"People of the Longhouse.\" It is still the model for Longhouse ceremonial buildings.<br><strong>Crafts:</strong> raised beadwork, black-ash and sweetgrass baskets, and cornhusk dolls are still made and sold.",
         "outside_english": false,
         "radius_km": 150,
         "sources": [
-          "Richter, Facing East (2001)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896)",
           "Handbook of North American Indians, vol. 15",
-          "BIA, Federal Register list of recognized tribes (2026)",
-          "H. Con. Res. 331, 102 Stat. 4932 (1988)"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.98,
-          41.42
-        ]
-      },
-      "properties": {
-        "name": "Pequot",
-        "also_known": "The Mohegan split from the Pequot and allied with the English",
-        "homeland": "Thames and Mystic river valleys, southeastern Connecticut.",
-        "economy": "Controlled much of the wampum and fur trade with Dutch traders in the 1620s and 1630s. Competition over that trade helped cause the Pequot War (1636–37), after which English colonists took over the region's trade.",
-        "legacy": "The Mashantucket Pequot and the Mohegan are federally recognized. The Mashantucket Pequot Tribal Nation owns and operates Foxwoods Resort Casino, and the Mohegan Tribe created Mohegan Sun in 1996, making Native nations major economic players in the same region again.",
-        "outside_english": false,
-        "radius_km": 22,
-        "sources": [
-          "Richter, Facing East (2001)",
-          "Handbook of North American Indians, vol. 15",
-          "BIA, Federal Register list of recognized tribes (2026)",
-          "Foxwoods Resort Casino, \"About Us\"",
-          "Mohegan Sun, \"About Mohegan Sun\""
+          "BIA, Federal Register list of recognized tribes (2026)"
         ]
       }
     },
@@ -209,14 +133,15 @@
       },
       "properties": {
         "name": "Narragansett",
-        "also_known": "",
-        "homeland": "West side of Narragansett Bay, Rhode Island.",
-        "economy": "One of the most powerful nations in southern New England, and major producers and traders of wampum, the shell beads that worked as money between Native nations and colonists.",
-        "legacy": "The Narragansett Indian Tribe of Rhode Island is federally recognized today.",
+        "also_known": "Includes the Narragansett, allied Eastern Niantic, and others",
+        "homeland": "Rhode Island, especially the west side of Narragansett Bay and its islands.",
+        "economy": "The Narragansett were one of the strongest peoples in southern New England, and their economy ran on shell money. Roger Williams, who founded Providence on their land, wrote that they made two kinds of beads: white wampum from periwinkle shells, worth six beads to an English penny, and black (dark purple) beads from quahog shells, worth twice as much. People who lived by the shore made it and \"Store up shells in Summer against Winter whereof to make their money.\" The English, French, and Dutch carried this \"Indian Money\" as far as 600 miles to buy furs, corn, and venison. Narragansett people strung it into necklaces, girdles worth ten pounds or more, and the caps and aprons of their sachems. They also understood price changes: a fathom of wampum fell from 9 or 10 shillings to 5 when beaver prices dropped in England, and many complained that \"the English cheat and deceive them.\" Williams warned that anyone trading with them needed \"Wisedome, Patience and Faithfulnesse,\" because they were sharp bargainers who said \"you lye\" and \"you deceive.\" Work was divided by trade: \"some who follow onely making of Bowes, some Arrowes, some Dishes,\" while women made all the pottery and did the planting, weeding, and harvesting of corn. When a new field was cleared, forty to a hundred neighbors came to help \"freely.\" People paid presents to their sachems. Williams added that even powerful sachems would not decide on \"Lawes, or Subsidies, or warres\" that the people opposed. By the 1640s many families preferred English or Dutch cloth mantles to furs because the cloth was lighter, and some kept their goods in English chests. Their strength alarmed their neighbors: the Wampanoag feared them, and in 1621–22 the Narragansett sachem Canonicus sent Plymouth a bundle of arrows wrapped in a snakeskin as a challenge.",
+        "legacy": "<strong>Wampum:</strong> quahog-shell wampum is still carved and worn today, and the purple-and-white beads remain a symbol of Narragansett and southern New England Native culture.<br><strong>Stonework:</strong> Narragansett stonemasons were known for building the stone walls and foundations of Rhode Island in the 1700s and 1800s.<br><strong>Canoes:</strong> Williams describes a man burning and hewing out a chestnut-log canoe in ten or twelve days, then taking it out on the ocean to fish. That dugout method is still demonstrated today.<br><strong>Food:</strong> \"succotash\" and \"squash\" both come from Narragansett words recorded by Williams. The corn-and-bean cooking behind them is part of New England food today.<br><strong>Language:</strong> Williams's Key (1643) was the first book in English about a Native American language, and the Narragansett use it in their language revival.<br><strong>Place names:</strong> Narragansett, Pawtucket, Pawtuxet, Woonsocket, Misquamicut, and Wickford's Cocumscussoc come from their language.",
         "outside_english": false,
         "radius_km": 22,
         "sources": [
-          "Richter, Facing East (2001)",
+          "Williams, A Key into the Language of America (1643)",
+          "Smith, Generall Historie (1624)",
           "Handbook of North American Indians, vol. 15",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
@@ -233,14 +158,14 @@
       },
       "properties": {
         "name": "Wampanoag",
-        "also_known": "",
-        "homeland": "Southeastern Massachusetts, Cape Cod, Martha's Vineyard, Nantucket, and eastern Rhode Island.",
-        "economy": "Farmed corn, beans, and squash, fished, and made wampum. Their leader Ousamequin (Massasoit) allied with Plymouth in 1621, and Wampanoag food and farming knowledge helped the colony survive.",
-        "legacy": "Conflict over land led to King Philip's War (1675–76). Today the Mashpee Wampanoag Tribe and the Wampanoag Tribe of Gay Head (Aquinnah) are federally recognized.",
+        "also_known": "Includes the Pokanoket, Nauset, Patuxet, Aquinnah, Mashpee, and others",
+        "homeland": "Southeastern Massachusetts and eastern Rhode Island, including Cape Cod, Martha's Vineyard, and Nantucket.",
+        "economy": "The Wampanoag farmed, fished, and hunted, and they controlled valuable resources that drew European traders early. In 1602 English explorers at the Elizabeth Islands found people wearing chains, collars, and drinking cups of red copper. The islanders said it came \"out of the earth in the Mayne,\" and they traded their beaver, marten, fox, and wildcat skins for knives, hatchets, beads, and bells. Seven of them stayed to help the English dig sassafras, a valuable export at the time. John Smith later called Martha's Vineyard and the lands near it \"abounding Countries of Copper, Corne, People and Mineralls.\" Their corn kept the first English colony alive. In 1620 the Pilgrims found about ten bushels of stored Wampanoag corn and some beans, and admitted that \"had we not thus haply found it, we had had no Corne for seede.\" Wampanoag society was organized under sachems. Edward Winslow wrote that lesser sachems paid tribute to great sachems, and that each sachem cared for \"the Widowes, Orphans, the aged and maimed.\" Land had fixed boundaries. When a deer was killed in a sachem's territory, he received the front part, or only the skin if it was killed in the water. The great sachem Massasoit claimed some 20 towns, and when the English visited him he told his people to bring their skins to trade with them. Wampanoag people also taught the colonists their skills. Squanto caught eels by treading them out of the mud with his feet. The English at Plymouth learned to fertilize their fields with the herring-like fish that swam upstream each spring, which they wrote \"manure their land.\" The economy was also shaken by violence and disease. In 1614 Captain Thomas Hunt kidnapped 24 people from the coast and sold them as slaves in Spain \"for Rials of eight.\" Squanto was one of them. An epidemic then emptied whole villages: Smith reported that at Patuxet \"all the people three or foure yeeres agoe there died on the plague.\"",
+        "legacy": "<strong>Wampum:</strong> Wampanoag artists still make jewelry from purple and white quahog shell. These are the same beads colonists once used as money.<br><strong>Mishoon (dugout canoes) and wetu (bark houses):</strong> Wampanoag staff still build both with traditional methods at the Wampanoag Homesite at Plimoth Patuxet Museums.<br><strong>Corn farming:</strong> growing corn, beans, and squash together, fertilized with fish, is the Native method the Plymouth colonists copied. The 1621 harvest feast with Massasoit is the root of the Thanksgiving story.<br><strong>Whaling:</strong> Aquinnah Wampanoag men were skilled whalers and served on many 1800s whaling ships out of New Bedford and Nantucket.<br><strong>Language reclamation:</strong> the Wôpanâak Language Reclamation Project brought the language back into daily use after more than a century without fluent speakers. It drew on Eliot's 1663 Bible and old Wampanoag-language records, and its founder, Jessie Little Doe Baird, received a MacArthur Fellowship in 2010.<br><strong>Place names:</strong> Mashpee, Nantucket, Hyannis, Cotuit, Mattapoisett, and Assonet all come from Wampanoag words.",
         "outside_english": false,
         "radius_km": 38,
         "sources": [
-          "Richter, Facing East (2001)",
+          "Smith, Generall Historie (1624)",
           "Handbook of North American Indians, vol. 15",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
@@ -257,14 +182,15 @@
       },
       "properties": {
         "name": "Massachusett",
-        "also_known": "",
-        "homeland": "Around Massachusetts Bay, including present-day Boston.",
-        "economy": "Farmed and fished around the bay. An epidemic from 1616 to 1619 killed most of the population, leaving cleared fields that Puritan settlers took over after 1630.",
-        "legacy": "The Massachusetts Bay Colony, the center of New England's economy, grew on their former lands.",
+        "also_known": "Includes the Neponset, Ponkapoag, Natick communities, and others",
+        "homeland": "The Massachusetts Bay area of eastern Massachusetts, from about Cape Ann south toward Plymouth, and inland along the Charles and Neponset rivers.",
+        "economy": "The Massachusett were farmers as well as fishers and hunters. John Smith, who sailed the coast in 1614, called their country \"the Paradise of all those parts.\" He saw islands \"planted with Corne, Groues, Mulberies, saluage Gardens,\" and large cornfields along the shore. French writers grouped the peoples south of Maine as the \"Armouchiquois.\" The French writer Lescarbot said they lived in one place because \"the people cultivate the soil.\" They pounded corn in a mortar and baked it between hot stones, or roasted it on the cob. He also noted wild hemp and groves of oak, walnut, plum, and chestnut. Because they grew so much corn, northern peoples like the Wabanaki traded with them for it. Smith reported that each main village \"for their Trade and Merchandize\" had other towns linked to it, and that their trade networks reached rivers and lakes far inland, where they took otters for fur. The Massachusett also traded and bargained with Europeans. When Smith's men took six or seven of their canoes after a fight, the Massachusett \"ransomed\" them that evening with beaver skins. By the 1620s their bargaining position had changed. An epidemic around 1616–19 killed most of the coastal population; Smith reported that where he had once seen 100 or 200 people, \"there is scarce ten.\" When the English trading post at Wessagusset ran out of food in 1622–23, some English settlers \"serued the Saluages for victuall,\" working for the Massachusett in exchange for food. After Plymouth's Captain Standish killed the Massachusett leader Pecksuot and others in 1623, Massachusett families left their villages to live in the swamps. Smith wrote that they suffered \"much mortalitie\" there and that \"the trade [was] spoiled.\"",
+        "legacy": "<strong>Wampum:</strong> coastal peoples, the Massachusett among them, made shell beads that the English colonists used as money. Massachusetts Bay Colony made wampum legal tender in 1637.<br><strong>The first Bible printed in the Americas:</strong> John Eliot's 1663 Bible was in the Massachusett language. Today it is a key source for bringing back the closely related Wampanoag (Wôpanâak) language.<br><strong>Corn farming:</strong> English colonists learned from Native farmers to grow corn, beans, and squash together and to put fish in the soil as fertilizer. Smith notes that at Plymouth the English \"manure their land\" with fish.<br><strong>Roads:</strong> many early roads around Boston followed older Native trails, such as the Old Connecticut Path.<br><strong>Names and words:</strong> the state is named for them; \"Massachusett\" is usually translated \"at the great hill,\" often taken to be the Blue Hills. So are places like Neponset, Natick, Cohasset, and Nantasket. \"Powwow\" and \"mugwump\" come from their language or a closely related one.",
         "outside_english": false,
         "radius_km": 30,
         "sources": [
-          "Richter, Facing East (2001)",
+          "Smith, Generall Historie (1624)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896)",
           "Handbook of North American Indians, vol. 15"
         ]
       }
@@ -282,12 +208,13 @@
         "name": "Wabanaki",
         "also_known": "Includes the Abenaki, Penobscot, Passamaquoddy, and others",
         "homeland": "Maine, New Hampshire, and Vermont, extending into Canada.",
-        "economy": "Hunted and traded beaver and other furs with both English and French traders, and farmed corn in southern areas. John Smith traded for furs along the Maine coast in 1614.",
-        "legacy": "Today the Penobscot Nation, Passamaquoddy Tribe, Houlton Band of Maliseet Indians, and Mi'kmaq Nation in Maine are federally recognized.",
+        "economy": "The Wabanaki lived in villages but moved with the seasons. In summer they fished along the coast, and in winter they hunted inland for beaver, moose, and caribou. At Port Royal the catch included herring, smelt, sardines, cod, seals, lobsters, and salmon. Northern Wabanaki grew little corn and got much of it by trading with peoples to the south. Leaders like Membertou collected no taxes; instead, a chief received a share of the hunt and gifts of beaver skins. A Mi'kmaq man told the Jesuit Biard, \"If we have a morsel of bread, we share it with our neighbor,\" and the French writer Lescarbot observed that there were \"no poor nor beggars among them.\" Beaver was the main trade good. John Smith estimated that 25,000 beaver skins went from these northern lands to France in 1614 alone. The French paid better prices than the English, so Native traders often favored them. Wabanaki people also knew the European fishing fleets well: Samoset, a sagamore from Maine, knew the names of most of the English ship captains who fished there.",
+        "legacy": "<strong>Canoes:</strong> Wabanaki birchbark canoe designs shaped the modern recreational canoe. Old Town Canoe started beside the Penobscot reservation at Indian Island, Maine.<br><strong>Snowshoes and toboggans:</strong> both grew out of designs like theirs, and \"toboggan\" is a Mi'kmaq word.<br><strong>Baskets:</strong> brown-ash and sweetgrass baskets are still made and sold today as a living art and source of income.<br><strong>Hockey sticks:</strong> Mi'kmaq woodworkers in Nova Scotia carved many of the early wooden sticks.<br><strong>Maple syrup:</strong> tapping maple trees for sap was an Indigenous practice in the region, and the Abenaki were among the peoples who did it.",
         "outside_english": false,
         "radius_km": 130,
         "sources": [
           "Smith, Generall Historie (1624)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896)",
           "Handbook of North American Indians, vol. 15",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
@@ -304,39 +231,17 @@
       },
       "properties": {
         "name": "Catawba",
-        "also_known": "",
-        "homeland": "Catawba River, Piedmont of North and South Carolina.",
-        "economy": "Farmers and traders. After Carolina was founded in 1670, they joined the deerskin trade with Charles Town merchants.",
-        "legacy": "The Catawba Indian Nation in South Carolina is federally recognized today.",
+        "also_known": "Includes the Esaw (Iswa), Kadapau, Sugaree, and allied Piedmont towns",
+        "homeland": "The Catawba River valley along the border of North and South Carolina, around present-day Rock Hill, South Carolina, and Charlotte, North Carolina.",
+        "economy": "By the end of the 1600s the Catawba were a large farming nation at the center of the Carolina deerskin trade. When the English explorer John Lawson walked through their country in 1701, he called the Esaws \"a very large Nation containing many thousand People,\" with towns so \"very thick\" that he passed through \"a great many Towns, and Settlements\" in a single day. He found \"no barren Land… but great plenty of Free-Stone, and good Timber,\" and saw men away \"hunting in the Woods\" while the women stayed home. Their food supply included more than corn: Lawson saw towns \"of not above 17 Houses\" storing \"more than 100 Gallons of Pigeons Oil,\" which they ate \"with Pulse, or Bread, as we do Butter.\" Traders from two English colonies were already active there. At the Kadapau king's house Lawson met John Stewart, a Scot from Virginia who \"had traded there for many Years\" and had brought \"seven Horses… loaded with English Goods for the Indians,\" most of which he had already sold. Colonial governments also demanded deerskins: the governor of South Carolina had \"sent Knots to all the Indians thereabouts, for every Town to send in 10 Skins.\" Lawson met a war captain travelling to trade with \"a Man-Slave… loaded with European Goods,\" a sign that the Carolina trade in captive people reached the region too. The Catawba quickly learned to copy European goods. One host showed Lawson \"a pair of Leather-Gloves, which he had made,\" and Lawson judged them \"very ingeniously done, considering it was the first Tryal.\" The trade also brought danger: raiders from the north, whom Lawson called \"Sinnagers, or Iroquois,\" attacked the area, and he passed seven stone heaps marking Indians killed by them.",
+        "legacy": "<strong>Catawba pottery:</strong> Catawba potters have kept up one of the oldest continuous pottery traditions in North America. They dig clay from the Catawba River area, shape it without a wheel, and fire it in open fires, much as their ancestors did. In the 1700s and 1800s they sold pots to settlers, and the work is collected by museums today.<br><strong>The Catawba Indian Nation:</strong> the Nation is federally recognized and based near Rock Hill, South Carolina, where the Catawba Cultural Center teaches pottery and language.<br><strong>The name:</strong> the Catawba River, Catawba County in North Carolina, and the Catawba grape all carry the name.",
         "outside_english": false,
         "radius_km": 55,
         "sources": [
+          "Lawson, A New Voyage to Carolina (1709)",
           "Handbook of North American Indians, vol. 14",
           "Gallay, The Indian Slave Trade (2002)",
           "BIA, Federal Register list of recognized tribes (2026)"
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.95,
-          33.55
-        ]
-      },
-      "properties": {
-        "name": "Westo",
-        "also_known": "",
-        "homeland": "Savannah River, near present-day Augusta, Georgia.",
-        "economy": "Armed with guns from Virginia and then Carolina traders, the Westo raided other Native towns in the 1670s and sold captives to English slave traders. Carolina helped destroy them in 1680 after switching to other trading partners.",
-        "legacy": "Shows how the English colonies pulled Native nations into the slave trade. Enslaving Native people was a major part of Carolina's early economy.",
-        "outside_english": false,
-        "radius_km": 45,
-        "sources": [
-          "Gallay, The Indian Slave Trade (2002)",
-          "Handbook of North American Indians, vol. 14"
         ]
       }
     },
