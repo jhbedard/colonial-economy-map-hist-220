@@ -130,21 +130,22 @@
         ]
       },
       "properties": {
-        "name": "New France (comparison)",
+        "name": "New France",
         "years": "1600s",
         "products": "Furs",
-        "enumerated": "It didn't directly: New France was a French colony, so England's Navigation Act did not apply to it.",
-        "native_role": "Native traders such as the Wendat brought furs to the French, and Native allies exchanged captives with the French as part of their alliances.",
-        "then": "Like the English colonies, New France depended on Native traders for its main export. Historian Brett Rushforth shows that captives taken in Native wars were exchanged with French allies and became enslaved laborers in the colony, linking the fur-trade alliances to slavery.",
+        "enumerated": "It didn't apply directly: New France was a French colony, outside England's laws. But section I closed English colonial trade to foreign ships, so French ships could not legally carry goods into or out of the English colonies.",
+        "native_role": "New France's fur trade depended on Native partners. The Wendat grew enough corn to trade it to hunting peoples such as the Algonquins and Nipissings for furs and skins, and then brought furs to the French. The Wendat, not the French, controlled who traveled to trade: Champlain, who lived among them in 1615–16, wrote that \"nobody goes from the country without the general consent of the chiefs.\" To keep these partners, Champlain fought on their side. The historian Thwaites wrote that Champlain \"early made war on the Iroquois\" to win the friendship of his Huron and Algonkin neighbors, which brought New France decades of Iroquois hostility. On the Atlantic coast, John Smith found in 1614 that Native traders favored the French, who \"afforded them better.\" Historian Brett Rushforth shows that Native allies also exchanged war captives with the French, who held them as enslaved laborers, linking the fur-trade alliances to slavery.",
         "legacy": "A comparison case: across colonial empires, European economies in North America depended on Native trade, and Native and Atlantic slavery overlapped.",
         "outside_english": true,
         "radius_km": 130,
         "sources": [
-          "Thwaites, ed., Jesuit Relations",
+          "Champlain, Voyages of Samuel de Champlain, vol. 3 (1615–18)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896), 11",
+          "Smith, Generall Historie (1624), 204",
           "Rushforth, Bonds of Alliance (2012)",
-          "Richter, Facing East (2001)"
+          "Navigation Act of 1660 (12 Car. II, c. 18), sec. I"
         ],
-        "label": "New France (comparison)"
+        "label": "New France"
       }
     }
   ]

@@ -256,16 +256,16 @@
       },
       "properties": {
         "name": "Wendat",
-        "also_known": "Huron Confederacy",
-        "homeland": "Between Georgian Bay and Lake Simcoe, Ontario (New France).",
-        "economy": "A corn-farming confederacy that acted as middlemen in the French fur trade, trading corn and European goods to northern nations for beaver pelts and passing them on to French merchants. Haudenosaunee attacks scattered them in 1649.",
-        "legacy": "Today the Huron-Wendat Nation at Wendake, Quebec, and the Wyandotte Nation in Oklahoma (federally recognized in the US).",
+        "also_known": "Includes the four nations of the Wendat (Huron) confederacy, and their allies the Tionontati (Petun or Tobacco Nation)",
+        "homeland": "Huronia (Wendake), between Lake Simcoe and Georgian Bay in southern Ontario; after 1650, scattered to Quebec, the Great Lakes, and later Ohio, Michigan, Kansas, and Oklahoma.",
+        "economy": "The Wendat were the great farmers and traders of the north. When the French arrived there were about 16,000 of them, living in palisaded towns surrounded by \"fields of corn, beans, pumpkins, and tobacco.\" The historian Thwaites called them \"agricultural in habit, keen traders, and in the main sedentary.\" Samuel de Champlain, who lived among them in 1615–16, found their country \"very extensively cleared up,\" planted with \"a great quantity of Indian corn,\" squash, and sunflowers, whose seeds they pressed for oil. Women did the farming. They tilled, planted, and harvested the corn and spun hemp into fishing nets, and they planted enough to last \"three or four years, fearing that a bad year may befall them.\" They stored the corn in \"great casks made of the bark of trees\" inside longhouses that could hold \"twelve fires, and twenty-four families.\" That surplus made the Wendat the center of a trade network. Their hunting neighbors, the Algonquins and Nipissings, traded them furs and skins \"in exchange for Indian corn, meal, porcelain [shell beads], and fishing-nets,\" and their allies the Petun grew tobacco \"in a wide-spread barter with other tribes.\" Trade was organized by the community: councils decided \"what number of men may go from each village\" to trade, so that each town kept enough defenders, and \"nobody goes from the country without the general consent of the chiefs.\" Wealth was meant to circulate. Champlain found them \"very generous to one another in regard to provisions.\" He saw a girl at a dance wearing \"more than twelve pounds of porcelain.\" At the Feast of the Dead the Wendat buried shell necklaces, \"axes, kettles, sword-blades, knives\" with the bones of their relatives. Their role as middlemen to the French made them a target. Iroquois attacks in 1648–49 destroyed their towns, and the survivors scattered.",
+        "legacy": "<strong>Crafts:</strong> after resettling at Wendake near Quebec City, the Huron-Wendat became famous for making snowshoes, moccasins, canoes, and moose-hair embroidery, and Wendake craft businesses still make them today.<br><strong>Ancestral sites:</strong> the Jesuit mission Sainte-Marie among the Hurons and a Wendat village have been rebuilt in Midland, Ontario, and in 1999 the Wendat reburied ancestral remains from the Ossossané ossuary, the burial pit of a Feast of the Dead.<br><strong>The \"Huron Carol\":</strong> Jesous Ahatonhia, written in the Wendat language at the Jesuit mission, is Canada's oldest Christmas song and is still sung each year.<br><strong>Language revival:</strong> the Huron-Wendat Nation is bringing back the Wendat language, which had no fluent speakers for generations.<br><strong>Place names:</strong> Lake Huron, Wyandot County in Ohio, and Wyandotte County in Kansas (Kansas City, Kansas) carry their names.",
         "outside_english": true,
         "radius_km": 60,
         "sources": [
-          "Thwaites, ed., Jesuit Relations",
-          "Richter, Facing East (2001)",
-          "Crown-Indigenous Relations Canada, news release (May 16, 2024)",
+          "Champlain, Voyages of Samuel de Champlain, vol. 3 (1615–18)",
+          "Thwaites, ed., Jesuit Relations, vol. 1 (1896)",
+          "Handbook of North American Indians, vol. 15",
           "BIA, Federal Register list of recognized tribes (2026)"
         ]
       }
