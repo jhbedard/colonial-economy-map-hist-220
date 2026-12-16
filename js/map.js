@@ -98,6 +98,21 @@ function orNoData(value) {
   return (value === undefined || value === null || value === '') ? 'No data' : value;
 }
 
+// Show a card in the right-hand details panel (instead of a popup on the map).
+// Called when someone clicks a feature on the map.
+const detailsPanel = document.getElementById('details');
+function showDetails(html) {
+  detailsPanel.innerHTML = html;
+  detailsPanel.scrollTop = 0;          // start each new card at its top
+  // On phones the panel is below the map, so scroll it into view.
+  if (window.innerWidth <= 760) detailsPanel.scrollIntoView({ behavior: 'smooth' });
+}
+
+// Make a map feature show its card in the panel when clicked.
+function showOnClick(feature, html) {
+  feature.on('click', function () { showDetails(html); });
+}
+
 // Build the HTML shown in a popup for one Native nation.
 function nationPopup(p) {
   const sources = (p.sources && p.sources.length) ? p.sources.join('; ') : 'No data';
@@ -222,7 +237,7 @@ const LAYERS = [
 
         // Name label in the middle of the circle (shown only when zoomed in).
         circle.bindTooltip(p.name, { permanent: true, direction: 'center', className: 'nation-label' });
-        circle.bindPopup(nationPopup(p), { maxWidth: 320 });
+        showOnClick(circle, nationPopup(p));
         group.addLayer(circle);
       });
       return group;
@@ -266,7 +281,7 @@ const LAYERS = [
 
         // Hover label: the site's name appears when the mouse is over the dot.
         dot.bindTooltip(p.name, { direction: 'top', offset: [0, -8] });
-        dot.bindPopup(cropPopup(p), { maxWidth: 320 });
+        showOnClick(dot, cropPopup(p));
         group.addLayer(dot);
       });
       return group;
@@ -313,7 +328,7 @@ const LAYERS = [
         });
 
         dot.bindTooltip(p.name, { direction: 'top', offset: [0, -8] });
-        dot.bindPopup(tradePopup(p), { maxWidth: 320 });
+        showOnClick(dot, tradePopup(p));
         group.addLayer(dot);
       });
       return group;
@@ -355,7 +370,7 @@ const LAYERS = [
 
         // "sticky" makes the hover label follow the mouse along the line.
         line.bindTooltip(p.name, { sticky: true });
-        line.bindPopup(trailPopup(p), { maxWidth: 320 });
+        showOnClick(line, trailPopup(p));
         group.addLayer(line);
       });
       return group;
@@ -395,7 +410,7 @@ const LAYERS = [
           fillOpacity: 0.08,
           dashArray: '2 8'           // dotted edge = approximate region
         });
-        area.bindPopup(popupHtml, { maxWidth: 340 });
+        showOnClick(area, popupHtml);
         group.addLayer(area);
 
         // The name label: an HTML "pill" drawn with CSS (see .region-label in style.css).
@@ -413,7 +428,7 @@ const LAYERS = [
           }),
           title: p.name + ': click for details'
         });
-        label.bindPopup(popupHtml, { maxWidth: 340 });
+        showOnClick(label, popupHtml);
         group.addLayer(label);
       });
       return group;
@@ -427,7 +442,7 @@ const LAYERS = [
     info: 'The Navigation Act of 1660 listed "enumerated" goods (sugar, tobacco, cotton wool, indigo, ginger, ' +
           'and dyeing woods) that English colonies could ship only to England or other English territories. ' +
           'The Chesapeake\'s tobacco was on the list. The goods that came through Native trade, such as furs, ' +
-          'deerskins, and wampum, were not, and neither were New England\'s fish and timber. Each region\'s popup ' +
+          'deerskins, and wampum, were not, and neither were New England\'s fish and timber. Each region\'s card ' +
           'shows which of its goods were enumerated and what role Native peoples played.'
   }
   // All five planned layers are now in this list.

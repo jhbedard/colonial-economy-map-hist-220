@@ -36,7 +36,7 @@
           Native Americans were central economic actors in the 1600s: farmers, traders,
           middlemen, and producers of goods the colonies depended on. Many of the economic
           patterns from this era still shape North America today.
-          <strong>Click anything on the map</strong> to see what happened then, what it led to, and the sources.
+          <strong>Click anything on the map</strong> to read what happened then, what it led to, and the sources in the panel on the right.
         </p>
 
         <h2>Layers</h2>
@@ -108,6 +108,11 @@
 
     <!-- MAP: Leaflet draws the map inside this div -->
     <main id="map" aria-label="Interactive map"></main>
+
+    <!-- DETAILS PANEL (right side): map.js puts the card for whatever you click here -->
+    <aside class="details" id="details" aria-live="polite">
+      <p class="details-hint">Click a circle, dot, trail, or region name on the map to read about it here.</p>
+    </aside>
   </div>
 
 

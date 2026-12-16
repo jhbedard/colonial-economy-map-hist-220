@@ -19,8 +19,8 @@ h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
 }
 
 .sidebar {
-  width: 680px;           /* sidebar width (the map gets the rest) */
-  max-width: 50vw;        /* but never more than half a laptop screen */
+  width: 475px;           /* left sidebar width (30% narrower than before) */
+  max-width: 32vw;        /* never more than about a third of the screen */
   flex-shrink: 0;
   overflow-y: auto;       /* sidebar scrolls on its own if text is long */
   padding: 1rem 1.2rem;
@@ -31,6 +31,20 @@ h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
 #map {
   flex: 1;                /* map takes all remaining width */
 }
+
+/* Right-hand panel: shows the full card for whatever was clicked on the map */
+.details {
+  width: 420px;
+  max-width: 30vw;
+  flex-shrink: 0;
+  overflow-y: auto;       /* long cards scroll inside the panel */
+  padding: 1rem 1.2rem;
+  border-left: 1px solid #d8cfbd;
+  background: #fbf8f1;
+}
+.details-hint { color: #6b5d48; font-style: italic; }
+.details .popup h3 { font-size: 1.2rem; }
+.details .popup p { line-height: 1.5; }
 
 .subtitle { margin: 0 0 0.8rem; color: #6b5d48; font-style: italic; }
 .intro { font-size: 0.95rem; line-height: 1.45; }
@@ -132,6 +146,9 @@ h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
   .layout { flex-direction: column; height: auto; }
   #map { height: 60vh; order: -1; }   /* order: -1 puts the map first */
   .sidebar { width: 100%; max-width: none; border-right: none; border-top: 1px solid #d8cfbd; }
+  /* On phones the card panel sits right under the map (order 0), above the sidebar */
+  .details { width: 100%; max-width: none; border-left: none; border-top: 1px solid #d8cfbd; order: 0; }
+  .sidebar { order: 1; }
 }
 
 /* ===== Layer 5: clickable region name labels =====
