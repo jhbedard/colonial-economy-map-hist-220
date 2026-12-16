@@ -1,0 +1,127 @@
+{
+  "type": "FeatureCollection",
+  "_note": "Layer 2: Native crops and farming knowledge. Each point marks a place where Native crops or farming methods shaped a colony's economy. Locations are approximate. Coordinates are [longitude, latitude].",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78,
+          37.21
+        ]
+      },
+      "properties": {
+        "name": "Jamestown: corn first, then tobacco",
+        "date": "1607–1614",
+        "crops": "Corn; tobacco",
+        "then": "Jamestown's first colonists did not grow enough food and relied on corn traded or taken from the Powhatan. When that supply broke down in the winter of 1609–1610 (the \"Starving Time\"), most of the colonists died. Around 1612, John Rolfe began growing a sweeter tobacco from seed brought from the Caribbean, a crop first developed by Native peoples there, and the first shipment went to England in 1614.",
+        "legacy": "Tobacco became Virginia's main export and shaped the Chesapeake's plantation economy and its demand for labor, first indentured servants and then enslaved Africans. Virginia still produces tobacco today.",
+        "location_note": "Jamestown Island, Virginia",
+        "outside_english": false,
+        "sources": [
+          "Smith, Generall Historie (1624)",
+          "Walsh, Motives of Honor, Pleasure, and Profit (2010)",
+          "Richter, Facing East (2001)",
+          "Virginia Tobacco Board, Annual Report FY 2024–2025"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.43,
+          38.19
+        ]
+      },
+      "properties": {
+        "name": "St. Mary's City: settling on Yaocomaco fields",
+        "date": "1634",
+        "crops": "Corn",
+        "then": "Maryland's first colonists settled in a Yaocomaco town by agreement and planted in fields the Yaocomaco had already cleared. That gave them a food supply in their first year, which Jamestown never had.",
+        "legacy": "Today Historic St. Mary's City is an outdoor museum and archaeological park on the site, run by a Maryland state commission. Like Virginia, Maryland built its colonial economy on tobacco.",
+        "location_note": "St. Mary's City, Maryland",
+        "outside_english": false,
+        "sources": [
+          "Handbook of North American Indians, vol. 15",
+          "Walsh, Motives of Honor, Pleasure, and Profit (2010)",
+          "Maryland Manual, Historic St. Mary's City Commission"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.67,
+          41.96
+        ]
+      },
+      "properties": {
+        "name": "Plymouth: Patuxet fields and Tisquantum",
+        "date": "1620–1621",
+        "crops": "Corn; beans; squash",
+        "then": "Plymouth was built on the cleared fields of Patuxet, a Wampanoag town emptied by an epidemic in 1616–1619. In the spring of 1621, Tisquantum (Squanto), a Patuxet man, showed the colonists how to plant corn. Plymouth's governor, William Bradford, wrote that he taught them to plant fish with the corn as fertilizer. Historians debate whether that method was a Native practice or one he learned in Europe.",
+        "legacy": "Plymouth survived its first years because of Native fields, seed, and knowledge. Corn, beans, and squash remain staples of North American farming and food.",
+        "location_note": "Plymouth, Massachusetts",
+        "outside_english": false,
+        "sources": [
+          "Bradford, Of Plymouth Plantation",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.1,
+          42.95
+        ]
+      },
+      "properties": {
+        "name": "Haudenosaunee farming: the Three Sisters",
+        "date": "1600s",
+        "crops": "Corn; beans; squash",
+        "then": "Haudenosaunee women farmed large fields of corn, beans, and squash planted together in mounds. The corn stalks support the beans, the beans add nitrogen to the soil, and the squash leaves shade out weeds. Their harvests supported towns of hundreds or thousands of people, and the food surplus supported trade and diplomacy.",
+        "legacy": "The US Department of Agriculture's National Agricultural Library describes the Three Sisters as a farming model that was, and still is, culturally and spiritually significant to Native peoples.",
+        "location_note": "Approximate: Haudenosaunee homeland, central New York",
+        "outside_english": false,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "Marsh, \"The Three Sisters,\" USDA National Agricultural Library"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8,
+          44.6
+        ]
+      },
+      "properties": {
+        "name": "Wendat corn traded for furs",
+        "date": "1600s (to 1649)",
+        "crops": "Corn",
+        "then": "Wendat farmers grew more corn than they needed and traded the surplus to northern hunting peoples for furs and meat. They then traded those furs to the French. Farming was the base of the Wendat's role as middlemen in the fur trade.",
+        "legacy": "Shows that Native farming surpluses supported long-distance trade networks. The Huron-Wendat Nation lives today at Wendake, Quebec.",
+        "location_note": "Approximate: Wendake (Huronia), Georgian Bay, Ontario",
+        "outside_english": true,
+        "sources": [
+          "Thwaites, ed., Jesuit Relations",
+          "Richter, Facing East (2001)",
+          "Crown-Indigenous Relations Canada, news release (May 16, 2024)"
+        ]
+      }
+    }
+  ]
+}

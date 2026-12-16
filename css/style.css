@@ -1,0 +1,155 @@
+/* ===== Basic page setup ===== */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #222;
+  background: #f7f3ea; /* warm parchment tone */
+}
+
+h1 { font-size: 1.4rem; margin: 0 0 0.2rem; }
+h2 { font-size: 1rem; margin: 1.2rem 0 0.4rem; text-transform: uppercase; letter-spacing: 0.05em; color: #5a4a32; }
+h3 { font-size: 0.95rem; margin: 1rem 0 0.3rem; }
+
+/* ===== Layout: sidebar on the left, map on the right ===== */
+.layout {
+  display: flex;
+  height: 100vh;          /* fill the screen height */
+}
+
+.sidebar {
+  width: 680px;           /* sidebar width (the map gets the rest) */
+  max-width: 50vw;        /* but never more than half a laptop screen */
+  flex-shrink: 0;
+  overflow-y: auto;       /* sidebar scrolls on its own if text is long */
+  padding: 1rem 1.2rem;
+  border-right: 1px solid #d8cfbd;
+  background: #fbf8f1;
+}
+
+#map {
+  flex: 1;                /* map takes all remaining width */
+}
+
+.subtitle { margin: 0 0 0.8rem; color: #6b5d48; font-style: italic; }
+.intro { font-size: 0.95rem; line-height: 1.45; }
+
+/* ===== Layer checkboxes ===== */
+.layer-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.3rem 0;
+  cursor: pointer;
+}
+.layer-toggle input { width: 1.1rem; height: 1.1rem; }
+
+/* ===== Legend ===== */
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+.legend-swatch {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;     /* round, to match the circles on the map */
+  flex-shrink: 0;
+}
+.legend-empty { color: #777; font-size: 0.9rem; font-style: italic; }
+/* Legend swatch for trails: a short dashed line instead of a circle */
+.legend-line { width: 26px; height: 0; flex-shrink: 0; }
+
+/* ===== Layer explanations ===== */
+.layer-info-block p { font-size: 0.9rem; line-height: 1.45; margin: 0.3rem 0 0.8rem; }
+
+/* ===== Popups ===== */
+.popup h3 { margin: 0 0 0.1rem; font-size: 1.05rem; }
+.popup .aka { margin: 0 0 0.5rem; color: #666; font-style: italic; font-size: 0.85rem; }
+.popup .label { font-weight: bold; color: #5a4a32; margin: 0.5rem 0 0.1rem; }
+.popup p { margin: 0; line-height: 1.4; }
+.popup .sources { font-size: 0.8rem; color: #555; margin-top: 0.6rem; }
+.popup .flag { margin-top: 0.5rem; font-size: 0.8rem; color: #8a5a00; }
+
+/* ===== Name labels on the map =====
+   Hidden when zoomed out (too crowded), shown when zoomed in.
+   map.js adds the class "show-labels" to the map when zoom is high enough. */
+.nation-label {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  font-weight: bold;
+  font-size: 0.8rem;
+  color: #1d2b3a;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff;
+  display: none;
+}
+.show-labels .nation-label { display: block; }
+.nation-label::before { display: none; } /* hide Leaflet's little tooltip arrow */
+
+/* ===== Sidebar tabs (Home / Sources) =====
+   map.js adds the class "active" to the clicked tab and shows its panel. */
+.tabs {
+  display: flex;
+  gap: 0.25rem;
+  border-bottom: 2px solid #d8cfbd;
+  margin: 0.6rem 0 0.8rem;
+}
+.tab {
+  font: inherit;
+  font-size: 0.95rem;
+  padding: 0.45rem 1.1rem;
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  background: transparent;
+  color: #5a4a32;
+  cursor: pointer;
+  margin-bottom: -2px;          /* sit on top of the line under the tabs */
+}
+.tab:hover { background: #f1ead9; }
+.tab.active {
+  background: #fbf8f1;
+  border-color: #d8cfbd;
+  border-bottom: 2px solid #fbf8f1;  /* hides the line under the active tab */
+  font-weight: bold;
+  color: #222;
+}
+.tab:focus-visible { outline: 2px solid #0072B2; outline-offset: 2px; }
+
+/* ===== Sources tab: the full citation lists =====
+   (Named "sources-list", not "sources", because popups use a .sources class too.) */
+.sources-list { font-size: 0.9rem; line-height: 1.45; }
+.sources-list ul { padding-left: 1.2rem; }
+.sources-list li { margin-bottom: 0.35rem; }
+.sources-list .note { color: #555; font-style: italic; }
+
+/* ===== Mobile: stack the map on top of the sidebar ===== */
+@media (max-width: 760px) {
+  .layout { flex-direction: column; height: auto; }
+  #map { height: 60vh; order: -1; }   /* order: -1 puts the map first */
+  .sidebar { width: 100%; max-width: none; border-right: none; border-top: 1px solid #d8cfbd; }
+}
+
+/* ===== Layer 5: clickable region name labels =====
+   Leaflet puts these "pill" labels at the center of each colonial region.
+   The outer .region-label element is positioned by Leaflet (via CSS transform),
+   so all styling goes on the inner <span>. */
+.region-label { width: 0; height: 0; }          /* zero-size anchor at the region's center */
+.region-label span {
+  display: inline-block;
+  background: #ffffffe6;
+  border: 2px solid #56B4E9;   /* Okabe–Ito sky blue, matches the region circles */
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 0.78rem;
+  font-weight: bold;
+  color: #1d2b3a;
+  white-space: nowrap;
+  cursor: pointer;
+  transform: translate(-50%, -50%);  /* center the pill on the anchor point */
+}
+.region-label.comparison span { border: 2px dashed #E69F00; }  /* New France */

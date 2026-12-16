@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Native Nations and the Colonial Economy, 1600s</title>
+
+  <!-- Leaflet map library (CSS + JS) from a CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <!-- Our own styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="layout">
+    <!-- SIDEBAR: title, then two tabs (Home and Sources) -->
+    <aside class="sidebar">
+      <h1>Native Nations and the Colonial Economy</h1>
+      <p class="subtitle">English colonies in North America, 1600s</p>
+
+      <!-- TAB BUTTONS: map.js switches which panel is visible when one is clicked -->
+      <nav class="tabs" role="tablist" aria-label="Sidebar sections">
+        <button class="tab active" role="tab" id="tabbtn-home" data-tab="home"
+                aria-selected="true" aria-controls="tab-home">Home</button>
+        <button class="tab" role="tab" id="tabbtn-sources" data-tab="sources"
+                aria-selected="false" aria-controls="tab-sources">Sources</button>
+      </nav>
+
+      <!-- HOME TAB: intro, layer toggles, legend, layer explanations -->
+      <section class="tab-panel" id="tab-home" role="tabpanel" aria-labelledby="tabbtn-home">
+        <p class="intro">
+          Native Americans were central economic actors in the 1600s: farmers, traders,
+          middlemen, and producers of goods the colonies depended on. Many of the economic
+          patterns from this era still shape North America today.
+          <strong>Click anything on the map</strong> to see what happened then, what it led to, and the sources.
+        </p>
+
+        <h2>Layers</h2>
+        <!-- map.js fills this list with one checkbox per layer -->
+        <div id="layer-controls"></div>
+
+        <h2>Legend</h2>
+        <!-- map.js fills this with the legend for whichever layers are turned on -->
+        <div id="legend"></div>
+
+        <h2>About the layers</h2>
+        <!-- map.js fills this with a short explanation of each active layer -->
+        <div id="layer-info"></div>      </section>
+
+      <!-- SOURCES TAB: full source citations (hidden until its tab is clicked) -->
+      <section class="tab-panel sources-list" id="tab-sources" role="tabpanel" aria-labelledby="tabbtn-sources" hidden>
+        <h3>Primary sources</h3>
+        <ul>
+          <li>Bradford, William. <em>Of Plymouth Plantation, 1620–1647.</em> Edited by Samuel Eliot Morison. New York: Alfred A. Knopf, 1952.</li>
+          <li>England. <em>An Act for the Encourageing and increasing of Shipping and Navigation</em> [Navigation Act]. 12 Car. II, c. 18. 1660. In <em>Statutes of the Realm,</em> vol. 5, 1625–80, 246–250. London, 1819. Text via legislation.gov.uk.</li>
+          <li>Shurtleff, Nathaniel B., ed. <em>Records of the Governor and Company of the Massachusetts Bay in New England.</em> Vol. 1, 1628–1641. Boston: William White, 1853.</li>
+          <li>Smith, John. <em>The Generall Historie of Virginia, New-England, and the Summer Isles.</em> London: Printed by I. D. and I. H. for Michael Sparkes, 1624.</li>
+          <li>Thwaites, Reuben Gold, ed. <em>The Jesuit Relations and Allied Documents: Travels and Explorations of the Jesuit Missionaries in New France, 1610–1791.</em> 73 vols. Cleveland: Burrows Brothers, 1896–1901.</li>
+        </ul>
+
+        <h3>Secondary sources</h3>
+        <ul>
+          <li>Carlos, Ann M., and Frank D. Lewis. <em>Commerce by a Frozen Sea: Native Americans and the European Fur Trade.</em> Philadelphia: University of Pennsylvania Press, 2010.</li>
+          <li>Gallay, Alan. <em>The Indian Slave Trade: The Rise of the English Empire in the American South, 1670–1717.</em> New Haven: Yale University Press, 2002.</li>
+          <li>Mancall, Peter C. <em>Hakluyt's Promise: An Elizabethan's Obsession for an English America.</em> New Haven: Yale University Press, 2007.</li>
+          <li>Richter, Daniel K. <em>Facing East from Indian Country: A Native History of Early America.</em> Cambridge, MA: Harvard University Press, 2001.</li>
+          <li>Rushforth, Brett. <em>Bonds of Alliance: Indigenous and Atlantic Slaveries in New France.</em> Chapel Hill: University of North Carolina Press, 2012.</li>
+          <li>Walsh, Lorena S. <em>Motives of Honor, Pleasure, and Profit: Plantation Management in the Colonial Chesapeake, 1607–1763.</em> Chapel Hill: University of North Carolina Press, 2010.</li>
+        </ul>
+
+        <h3>Reference works</h3>
+        <ul>
+          <li>Trigger, Bruce G., ed. <em>Handbook of North American Indians.</em> Vol. 15, <em>Northeast.</em> Washington, DC: Smithsonian Institution, 1978.</li>
+          <li>Fogelson, Raymond D., ed. <em>Handbook of North American Indians.</em> Vol. 14, <em>Southeast.</em> Washington, DC: Smithsonian Institution, 2004.</li>
+        </ul>
+
+        <!-- Official records used ONLY for the "Legacy today" facts (modern status of nations, etc.).
+             Each was checked against the actual document on Dec. 15, 2026. -->
+        <h3>Government and tribal records (for "Legacy today" facts)</h3>
+        <ul>
+          <li>Crown-Indigenous Relations and Northern Affairs Canada. "Huron-Wendat Nation and the Government of Canada Settle Claim for Rockmont Reserve." News release, Wendake, Quebec, May 16, 2024.</li>
+          <li>Delaware General Assembly (148th). Chapter 346 (House Substitute No. 1 for House Bill No. 434), recognizing the Nanticoke Indian Tribe. Approved August 2, 2016.</li>
+          <li>Finlay, Nancy. "Thomas Hooker: Connecticut's Founding Father." <em>Connecticut History,</em> Connecticut Humanities, September 20, 2021.</li>
+          <li>Foxwoods Resort Casino. "About Us." foxwoods.com. Accessed December 15, 2026.</li>
+          <li>Library of Virginia. "We're Still Here: Virginia's First Peoples." <em>Myth &amp; Memory</em> online exhibition. Accessed December 15, 2026.</li>
+          <li>Marsh, Emily. "The Three Sisters of Indigenous American Agriculture." USDA National Agricultural Library. Accessed December 15, 2026.</li>
+          <li>Maryland. Executive Order 01.01.2012.01, "Recognition of the Maryland Indian Status of the Piscataway Conoy Tribe," and Executive Order 01.01.2012.02, "Recognition of the Maryland Indian Status of the Piscataway Indian Nation." Effective January 9, 2012.</li>
+          <li>Maryland State Archives. "Historic St. Mary's City Commission: Origin &amp; Functions." <em>Maryland Manual On-Line,</em> 2025.</li>
+          <li>Mohegan Sun. "About Mohegan Sun." mohegansun.com. Accessed December 15, 2026.</li>
+          <li>National Park Service. "Mohawk Trail." nps.gov. Last updated July 8, 2020.</li>
+          <li>New Jersey Office of the Attorney General. "AG Grewal Announces Settlement of Nanticoke Lenni-Lenape Lawsuits." News release, November 15, 2018.</li>
+          <li>North Carolina Department of Natural and Cultural Resources. "Trading Path (G-35)." North Carolina Highway Historical Marker Program, December 19, 2023.</li>
+          <li>U.S. Congress. H. Con. Res. 331, "Iroquois Confederacy and Indian Nations—Recognizing Contributions to the United States." 100th Cong., agreed to October 21, 1988. 102 Stat. 4932.</li>
+          <li>U.S. Department of the Interior, Bureau of Indian Affairs. "Indian Entities Recognized by and Eligible To Receive Services From the United States Bureau of Indian Affairs." <em>Federal Register</em> 91, no. 20 (January 30, 2026): 4102–4106.</li>
+          <li>Virginia Tobacco Board. <em>Annual Report, Fiscal Year 2024–2025.</em> Richmond: Virginia Department of Agriculture and Consumer Services, July 28, 2025.</li>
+        </ul>
+
+        <p class="note">
+          Locations of Native homelands are approximate and shown as soft areas, not borders:
+          territories shifted over the century through trade, war, disease, and colonization.
+          Base map: Esri World Terrain Base (sources: USGS, Esri, TANA, DeLorme, and NPS).
+        </p>
+      </section>
+    </aside>
+
+    <!-- MAP: Leaflet draws the map inside this div -->
+    <main id="map" aria-label="Interactive map"></main>
+  </div>
+
+
+  <!-- Our map code. Loaded last so the page elements above already exist. -->
+  <script src="js/map.js"></script>
+</body>
+</html>

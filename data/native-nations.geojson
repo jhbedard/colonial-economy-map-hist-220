@@ -1,0 +1,369 @@
+{
+  "type": "FeatureCollection",
+  "_note": "Layer 1: Native nations, c. 1600-1650. Each point is the approximate CENTER of a core homeland; radius_km is a rough size for the soft circle drawn on the map. Locations are approximate by design. Coordinates are [longitude, latitude].",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9,
+          37.45
+        ]
+      },
+      "properties": {
+        "name": "Powhatan",
+        "also_known": "Homeland called Tsenacommacah",
+        "homeland": "Tidewater Virginia, along the James, York, and Rappahannock rivers.",
+        "economy": "A paramount chiefdom of about 30 communities that farmed corn, beans, and squash and collected tribute in corn, skins, and copper. In Jamestown's first years, colonists depended on trading with the Powhatan for corn.",
+        "legacy": "The Pamunkey and Mattaponi, representing the original treaty signers, still pay an annual tribute to Virginia's government, a tradition from the treaties of 1646 and 1677. The Pamunkey Indian Tribe is federally recognized. Tobacco, a Native American crop, became Virginia's main export.",
+        "outside_english": false,
+        "radius_km": 85,
+        "sources": [
+          "Smith, Generall Historie (1624)",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "Library of Virginia, \"We're Still Here\"",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.95,
+          38.65
+        ]
+      },
+      "properties": {
+        "name": "Piscataway",
+        "also_known": "Conoy",
+        "homeland": "North shore of the Potomac River, southern Maryland.",
+        "economy": "Led a chiefdom along the Potomac. Maryland's first English town, St. Mary's City (1634), was built on land of the Yaocomaco, a neighboring people, and early Maryland colonists traded with Native communities for corn and furs.",
+        "legacy": "In 2012, Maryland formally recognized two Piscataway groups, the Piscataway Conoy Tribe and the Piscataway Indian Nation, by executive order.",
+        "outside_english": false,
+        "radius_km": 40,
+        "sources": [
+          "Handbook of North American Indians, vol. 15",
+          "Maryland Executive Orders 01.01.2012.01 and .02"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.75,
+          38.55
+        ]
+      },
+      "properties": {
+        "name": "Nanticoke",
+        "also_known": "",
+        "homeland": "Eastern Shore of the Chesapeake Bay (Delmarva Peninsula).",
+        "economy": "Farmed, fished, and traded with Maryland and Virginia colonists. Over the century, English tobacco planters steadily took over their land.",
+        "legacy": "The Nanticoke Indian Tribe is recognized by the State of Delaware (2016 law), and New Jersey recognizes the Nanticoke Lenni-Lenape Tribal Nation as an American Indian tribe.",
+        "outside_english": false,
+        "radius_km": 45,
+        "sources": [
+          "Handbook of North American Indians, vol. 15",
+          "Delaware Laws, 148th Gen. Assembly, ch. 346 (2016)",
+          "New Jersey Attorney General, news release (Nov. 15, 2018)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.35,
+          39.95
+        ]
+      },
+      "properties": {
+        "name": "Susquehannock",
+        "also_known": "",
+        "homeland": "Lower Susquehanna River, Pennsylvania and Maryland.",
+        "economy": "Powerful traders who supplied furs to Virginia, Maryland, and New Sweden traders. John Smith met them in 1608 and described them in his history.",
+        "legacy": "War and disease broke up the nation after the 1670s.",
+        "outside_english": false,
+        "radius_km": 55,
+        "sources": [
+          "Smith, Generall Historie (1624)",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9,
+          40.4
+        ]
+      },
+      "properties": {
+        "name": "Lenape",
+        "also_known": "Delaware",
+        "homeland": "Delaware River valley: New Jersey, eastern Pennsylvania, southern New York, and northern Delaware.",
+        "economy": "Farmed, fished, and traded furs with Dutch, Swedish, and then English colonists. William Penn began negotiating land purchases with them in 1682.",
+        "legacy": "Many Lenape were later forced west. Today the Delaware Tribe of Indians, the Delaware Nation (Oklahoma), and the Stockbridge Munsee Community (Wisconsin) are federally recognized.",
+        "outside_english": false,
+        "radius_km": 85,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.75,
+          42.45
+        ]
+      },
+      "properties": {
+        "name": "Mahican",
+        "also_known": "Mohican",
+        "homeland": "Upper Hudson River valley, New York.",
+        "economy": "Traded furs with the Dutch at Fort Orange (later Albany). Lost control of that trade to the Mohawk in fighting during the 1620s.",
+        "legacy": "Today the Stockbridge Munsee Community in Wisconsin is federally recognized. Fort Orange, a fur-trade post, grew into Albany, New York's capital, after the English took over in 1664.",
+        "outside_english": false,
+        "radius_km": 55,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2,
+          42.9
+        ]
+      },
+      "properties": {
+        "name": "Haudenosaunee",
+        "also_known": "Iroquois Confederacy; Five Nations: Mohawk, Oneida, Onondaga, Cayuga, Seneca",
+        "homeland": "Central and western New York, from the Mohawk Valley to the Genesee River.",
+        "economy": "A confederacy of five nations that farmed large corn fields and fought for control of the beaver trade. After England took New Netherland in 1664, they traded with the English at Albany and formed the Covenant Chain alliance with New York (1677).",
+        "legacy": "The Tuscarora joined the confederacy around 1722, making it the Six Nations. Today Seneca, Cayuga, Oneida, Onondaga, Mohawk (Saint Regis), and Tuscarora nations are federally recognized. In 1988 Congress passed a resolution acknowledging \"the contribution made by the Iroquois Confederacy and other Indian Nations to the formation and development of the United States.\"",
+        "outside_english": false,
+        "radius_km": 150,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)",
+          "H. Con. Res. 331, 102 Stat. 4932 (1988)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.98,
+          41.42
+        ]
+      },
+      "properties": {
+        "name": "Pequot",
+        "also_known": "The Mohegan split from the Pequot and allied with the English",
+        "homeland": "Thames and Mystic river valleys, southeastern Connecticut.",
+        "economy": "Controlled much of the wampum and fur trade with Dutch traders in the 1620s and 1630s. Competition over that trade helped cause the Pequot War (1636–37), after which English colonists took over the region's trade.",
+        "legacy": "The Mashantucket Pequot and the Mohegan are federally recognized. The Mashantucket Pequot Tribal Nation owns and operates Foxwoods Resort Casino, and the Mohegan Tribe created Mohegan Sun in 1996, making Native nations major economic players in the same region again.",
+        "outside_english": false,
+        "radius_km": 22,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)",
+          "Foxwoods Resort Casino, \"About Us\"",
+          "Mohegan Sun, \"About Mohegan Sun\""
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.6,
+          41.55
+        ]
+      },
+      "properties": {
+        "name": "Narragansett",
+        "also_known": "",
+        "homeland": "West side of Narragansett Bay, Rhode Island.",
+        "economy": "One of the most powerful nations in southern New England, and major producers and traders of wampum, the shell beads that worked as money between Native nations and colonists.",
+        "legacy": "The Narragansett Indian Tribe of Rhode Island is federally recognized today.",
+        "outside_english": false,
+        "radius_km": 22,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9,
+          41.75
+        ]
+      },
+      "properties": {
+        "name": "Wampanoag",
+        "also_known": "",
+        "homeland": "Southeastern Massachusetts, Cape Cod, Martha's Vineyard, Nantucket, and eastern Rhode Island.",
+        "economy": "Farmed corn, beans, and squash, fished, and made wampum. Their leader Ousamequin (Massasoit) allied with Plymouth in 1621, and Wampanoag food and farming knowledge helped the colony survive.",
+        "legacy": "Conflict over land led to King Philip's War (1675–76). Today the Mashpee Wampanoag Tribe and the Wampanoag Tribe of Gay Head (Aquinnah) are federally recognized.",
+        "outside_english": false,
+        "radius_km": 38,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.05,
+          42.3
+        ]
+      },
+      "properties": {
+        "name": "Massachusett",
+        "also_known": "",
+        "homeland": "Around Massachusetts Bay, including present-day Boston.",
+        "economy": "Farmed and fished around the bay. An epidemic from 1616 to 1619 killed most of the population, leaving cleared fields that Puritan settlers took over after 1630.",
+        "legacy": "The Massachusetts Bay Colony, the center of New England's economy, grew on their former lands.",
+        "outside_english": false,
+        "radius_km": 30,
+        "sources": [
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0,
+          44.5
+        ]
+      },
+      "properties": {
+        "name": "Wabanaki",
+        "also_known": "Includes the Abenaki, Penobscot, Passamaquoddy, and others",
+        "homeland": "Maine, New Hampshire, and Vermont, extending into Canada.",
+        "economy": "Hunted and traded beaver and other furs with both English and French traders, and farmed corn in southern areas. John Smith traded for furs along the Maine coast in 1614.",
+        "legacy": "Today the Penobscot Nation, Passamaquoddy Tribe, Houlton Band of Maliseet Indians, and Mi'kmaq Nation in Maine are federally recognized.",
+        "outside_english": false,
+        "radius_km": 130,
+        "sources": [
+          "Smith, Generall Historie (1624)",
+          "Handbook of North American Indians, vol. 15",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9,
+          34.85
+        ]
+      },
+      "properties": {
+        "name": "Catawba",
+        "also_known": "",
+        "homeland": "Catawba River, Piedmont of North and South Carolina.",
+        "economy": "Farmers and traders. After Carolina was founded in 1670, they joined the deerskin trade with Charles Town merchants.",
+        "legacy": "The Catawba Indian Nation in South Carolina is federally recognized today.",
+        "outside_english": false,
+        "radius_km": 55,
+        "sources": [
+          "Handbook of North American Indians, vol. 14",
+          "Gallay, The Indian Slave Trade (2002)",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.95,
+          33.55
+        ]
+      },
+      "properties": {
+        "name": "Westo",
+        "also_known": "",
+        "homeland": "Savannah River, near present-day Augusta, Georgia.",
+        "economy": "Armed with guns from Virginia and then Carolina traders, the Westo raided other Native towns in the 1670s and sold captives to English slave traders. Carolina helped destroy them in 1680 after switching to other trading partners.",
+        "legacy": "Shows how the English colonies pulled Native nations into the slave trade. Enslaving Native people was a major part of Carolina's early economy.",
+        "outside_english": false,
+        "radius_km": 45,
+        "sources": [
+          "Gallay, The Indian Slave Trade (2002)",
+          "Handbook of North American Indians, vol. 14"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.75,
+          44.6
+        ]
+      },
+      "properties": {
+        "name": "Wendat",
+        "also_known": "Huron Confederacy",
+        "homeland": "Between Georgian Bay and Lake Simcoe, Ontario (New France).",
+        "economy": "A corn-farming confederacy that acted as middlemen in the French fur trade, trading corn and European goods to northern nations for beaver pelts and passing them on to French merchants. Haudenosaunee attacks scattered them in 1649.",
+        "legacy": "Today the Huron-Wendat Nation at Wendake, Quebec, and the Wyandotte Nation in Oklahoma (federally recognized in the US).",
+        "outside_english": true,
+        "radius_km": 60,
+        "sources": [
+          "Thwaites, ed., Jesuit Relations",
+          "Richter, Facing East (2001)",
+          "Crown-Indigenous Relations Canada, news release (May 16, 2024)",
+          "BIA, Federal Register list of recognized tribes (2026)"
+        ]
+      }
+    }
+  ]
+}

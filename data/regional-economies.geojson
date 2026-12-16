@@ -1,0 +1,152 @@
+{
+  "type": "FeatureCollection",
+  "_note": "Layer 5: Colonial regional economies and the Navigation Act of 1660. Each point is the approximate CENTER of a region; radius_km sets the size of the soft circle. Regions are approximate. 'enumerated' summarizes the region's goods against the list in section XVIII of the Act (12 Car. II, c. 18). Coordinates are [longitude, latitude]. 'label' is the short name shown on the map; optional 'label_at' [lng, lat] places the label somewhere other than the circle's center, so labels don't overlap.",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6,
+          37.9
+        ]
+      },
+      "properties": {
+        "name": "The Chesapeake (Virginia and Maryland)",
+        "years": "1607 onward (Maryland from 1634)",
+        "products": "Tobacco",
+        "enumerated": "YES: tobacco was on the 1660 list. From 1661 it could be shipped only to England, Ireland, Wales, or other English colonies.",
+        "native_role": "Tobacco was a Native American crop, and the colony survived its first years on Powhatan corn. Planters grew tobacco on land taken from the Powhatan and their neighbors.",
+        "then": "Promoters like Richard Hakluyt had argued that colonies would supply England with goods it otherwise bought from rivals. In the Chesapeake, that good turned out to be tobacco. Planters weighed profit against the costs of land and labor, relying first on indentured servants and then increasingly on enslaved Africans. Because tobacco was enumerated, planters had to sell into the English market, which shaped the prices they could get.",
+        "legacy": "The plantation economy and the shift to enslaved labor that took shape here defined the Chesapeake through the colonial era. Virginia still produces tobacco today.",
+        "outside_english": false,
+        "radius_km": 170,
+        "sources": [
+          "Navigation Act of 1660 (12 Car. II, c. 18), sec. XVIII",
+          "Walsh, Motives of Honor, Pleasure, and Profit (2010)",
+          "Mancall, Hakluyt's Promise (2007)",
+          "Smith, Generall Historie (1624)",
+          "Virginia Tobacco Board, Annual Report FY 2024–2025"
+        ],
+        "label": "Chesapeake"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9,
+          42.6
+        ]
+      },
+      "properties": {
+        "name": "New England",
+        "years": "1620 onward",
+        "products": "Fish, timber, furs, corn",
+        "enumerated": "NO: fish, timber, furs, and grain were not on the 1660 list.",
+        "native_role": "Native peoples supplied the furs, made the wampum that worked as money, and taught colonists to grow corn. Plymouth paid its debts with beaver bought from Native traders.",
+        "then": "John Smith promoted New England to investors by describing its fish, timber, and furs. In its early decades, the region's fur trade depended on Native hunters and on wampum made by coastal Native peoples. Because its main goods were not enumerated, the 1660 Act's list did not restrict where New Englanders could sell them.",
+        "legacy": "The region's economy grew around goods the 1660 list did not cover, so its trade developed differently from the Chesapeake's tobacco economy.",
+        "outside_english": false,
+        "radius_km": 150,
+        "sources": [
+          "Navigation Act of 1660 (12 Car. II, c. 18), sec. XVIII",
+          "Smith, Generall Historie (1624)",
+          "Bradford, Of Plymouth Plantation",
+          "Richter, Facing East (2001)"
+        ],
+        "label": "New England",
+        "label_at": [
+          -71.9,
+          43.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0,
+          42.2
+        ]
+      },
+      "properties": {
+        "name": "New York (formerly New Netherland)",
+        "years": "English from 1664",
+        "products": "Furs",
+        "enumerated": "NO: furs were not on the 1660 list.",
+        "native_role": "The Haudenosaunee, especially the Mohawk, controlled the fur trade at Albany and decided which Europeans to trade and ally with.",
+        "then": "England took New Netherland from the Dutch in 1664 and inherited its fur trade at Fort Orange, renamed Albany. The colony's trade depended on its relationship with the Haudenosaunee, formalized in the Covenant Chain alliance (1677).",
+        "legacy": "Albany, a fur-trade town, became the capital of New York and the center of the colony's diplomacy with the Haudenosaunee.",
+        "outside_english": false,
+        "radius_km": 110,
+        "sources": [
+          "Navigation Act of 1660 (12 Car. II, c. 18), sec. XVIII",
+          "Richter, Facing East (2001)",
+          "Handbook of North American Indians, vol. 15"
+        ],
+        "label": "New York",
+        "label_at": [
+          -74.6,
+          41.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.2,
+          33.2
+        ]
+      },
+      "properties": {
+        "name": "Carolina",
+        "years": "1670 onward",
+        "products": "Deerskins; enslaved Native captives",
+        "enumerated": "NO: deerskins were not on the 1660 list.",
+        "native_role": "Native hunters supplied the deerskins. Carolina traders also bought Native captives from allied nations such as the Westo and sold them into slavery, often outside the colony.",
+        "then": "Carolina's early economy was built on trade with Native nations: deerskins for export and a large trade in enslaved Native people. Colonists armed allied nations, who raided other Native towns for captives.",
+        "legacy": "The Indian slave trade drew Native nations across the Southeast into English commerce and warfare. Historian Alan Gallay argues it was central to the rise of English power in the American South.",
+        "outside_english": false,
+        "radius_km": 140,
+        "sources": [
+          "Navigation Act of 1660 (12 Car. II, c. 18), sec. XVIII",
+          "Gallay, The Indian Slave Trade (2002)",
+          "Handbook of North American Indians, vol. 14"
+        ],
+        "label": "Carolina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0,
+          45.9
+        ]
+      },
+      "properties": {
+        "name": "New France (comparison)",
+        "years": "1600s",
+        "products": "Furs",
+        "enumerated": "Not applicable: a French colony, outside England's Navigation Acts.",
+        "native_role": "Native traders such as the Wendat brought furs to the French, and Native allies exchanged captives with the French as part of their alliances.",
+        "then": "Like the English colonies, New France depended on Native traders for its main export. Historian Brett Rushforth shows that captives taken in Native wars were exchanged with French allies and became enslaved laborers in the colony, linking the fur-trade alliances to slavery.",
+        "legacy": "A comparison case: across colonial empires, European economies in North America depended on Native trade, and Native and Atlantic slavery overlapped.",
+        "outside_english": true,
+        "radius_km": 130,
+        "sources": [
+          "Thwaites, ed., Jesuit Relations",
+          "Rushforth, Bonds of Alliance (2012)",
+          "Richter, Facing East (2001)"
+        ],
+        "label": "New France (comparison)"
+      }
+    }
+  ]
+}
